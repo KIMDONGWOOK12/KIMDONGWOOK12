@@ -23,480 +23,474 @@
     .f2{animation:fl 0.7s steps(1) 0.35s infinite}
     @keyframes fl{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
     
-    .mo0{animation:mok0 59.647647058823516s linear infinite backwards}
-    @keyframes mok0{0%{transform:translateX(0);opacity:0}0.84%{transform:translateX(0);opacity:0}0.92%{opacity:1}4.39%{transform:translateX(360px)}5.98%{transform:translateX(360px)}7.32%{transform:translateX(470px)}9.75%{transform:translateX(470px)}11.09%{transform:translateX(480px)}13.53%{transform:translateX(480px)}14.87%{transform:translateX(490px)}17.30%{transform:translateX(490px)}18.64%{transform:translateX(500px)}21.07%{transform:translateX(500px)}22.41%{transform:translateX(510px)}24.84%{transform:translateX(510px)}26.18%{transform:translateX(520px)}28.61%{transform:translateX(520px)}29.96%{transform:translateX(540px)}31.55%{transform:translateX(540px)}32.89%{transform:translateX(550px)}35.32%{transform:translateX(550px)}36.66%{transform:translateX(560px)}38.25%{transform:translateX(560px)}39.60%{transform:translateX(570px)}42.86%{transform:translateX(570px)}44.21%{transform:translateX(580px)}47.47%{transform:translateX(580px)}48.82%{transform:translateX(590px)}51.25%{transform:translateX(590px)}52.59%{transform:translateX(600px)}54.18%{transform:translateX(600px)}55.52%{transform:translateX(630px)}57.95%{transform:translateX(630px)}59.29%{transform:translateX(640px)}60.89%{transform:translateX(640px)}62.23%{transform:translateX(650px)}64.66%{transform:translateX(650px)}66.00%{transform:translateX(660px)}68.43%{transform:translateX(660px)}69.77%{transform:translateX(670px)}71.37%{transform:translateX(670px)}72.71%{transform:translateX(680px)}74.30%{transform:translateX(680px)}75.64%{transform:translateX(760px)}77.23%{transform:translateX(760px)}78.57%{transform:translateX(792px)}94.30%{transform:translateX(792px)}99.9%{opacity:1;transform:translateX(792px)}100%{opacity:0;transform:translateX(792px)}}
-    .ml0{animation:mlk0 59.647647058823516s linear infinite}
-    @keyframes mlk0{0%{transform:translateX(0)}5.14%{transform:translateX(0)}5.44%{transform:translateX(6px)}5.65%{transform:translateX(0)}8.08%{transform:translateX(0)}8.38%{transform:translateX(6px)}8.58%{transform:translateX(0)}8.92%{transform:translateX(0)}9.22%{transform:translateX(6px)}9.42%{transform:translateX(0)}11.85%{transform:translateX(0)}12.15%{transform:translateX(6px)}12.35%{transform:translateX(0)}12.69%{transform:translateX(0)}12.99%{transform:translateX(6px)}13.19%{transform:translateX(0)}15.62%{transform:translateX(0)}15.92%{transform:translateX(6px)}16.12%{transform:translateX(0)}16.46%{transform:translateX(0)}16.76%{transform:translateX(6px)}16.96%{transform:translateX(0)}19.39%{transform:translateX(0)}19.70%{transform:translateX(6px)}19.90%{transform:translateX(0)}20.23%{transform:translateX(0)}20.53%{transform:translateX(6px)}20.73%{transform:translateX(0)}23.17%{transform:translateX(0)}23.47%{transform:translateX(6px)}23.67%{transform:translateX(0)}24.00%{transform:translateX(0)}24.31%{transform:translateX(6px)}24.51%{transform:translateX(0)}26.94%{transform:translateX(0)}27.24%{transform:translateX(6px)}27.44%{transform:translateX(0)}27.78%{transform:translateX(0)}28.08%{transform:translateX(6px)}28.28%{transform:translateX(0)}30.71%{transform:translateX(0)}31.01%{transform:translateX(6px)}31.21%{transform:translateX(0)}33.64%{transform:translateX(0)}33.95%{transform:translateX(6px)}34.15%{transform:translateX(0)}34.48%{transform:translateX(0)}34.78%{transform:translateX(6px)}34.98%{transform:translateX(0)}37.42%{transform:translateX(0)}37.72%{transform:translateX(6px)}37.92%{transform:translateX(0)}40.35%{transform:translateX(0)}40.65%{transform:translateX(6px)}40.85%{transform:translateX(0)}41.19%{transform:translateX(0)}41.49%{transform:translateX(6px)}41.69%{transform:translateX(0)}42.03%{transform:translateX(0)}42.33%{transform:translateX(6px)}42.53%{transform:translateX(0)}44.96%{transform:translateX(0)}45.26%{transform:translateX(6px)}45.46%{transform:translateX(0)}45.80%{transform:translateX(0)}46.10%{transform:translateX(6px)}46.30%{transform:translateX(0)}46.64%{transform:translateX(0)}46.94%{transform:translateX(6px)}47.14%{transform:translateX(0)}49.57%{transform:translateX(0)}49.87%{transform:translateX(6px)}50.07%{transform:translateX(0)}50.41%{transform:translateX(0)}50.71%{transform:translateX(6px)}50.91%{transform:translateX(0)}53.34%{transform:translateX(0)}53.64%{transform:translateX(6px)}53.85%{transform:translateX(0)}56.28%{transform:translateX(0)}56.58%{transform:translateX(6px)}56.78%{transform:translateX(0)}57.11%{transform:translateX(0)}57.42%{transform:translateX(6px)}57.62%{transform:translateX(0)}60.05%{transform:translateX(0)}60.35%{transform:translateX(6px)}60.55%{transform:translateX(0)}62.98%{transform:translateX(0)}63.28%{transform:translateX(6px)}63.49%{transform:translateX(0)}63.82%{transform:translateX(0)}64.12%{transform:translateX(6px)}64.32%{transform:translateX(0)}66.75%{transform:translateX(0)}67.06%{transform:translateX(6px)}67.26%{transform:translateX(0)}67.59%{transform:translateX(0)}67.89%{transform:translateX(6px)}68.10%{transform:translateX(0)}70.53%{transform:translateX(0)}70.83%{transform:translateX(6px)}71.03%{transform:translateX(0)}73.46%{transform:translateX(0)}73.76%{transform:translateX(6px)}73.96%{transform:translateX(0)}76.39%{transform:translateX(0)}76.70%{transform:translateX(6px)}76.90%{transform:translateX(0)}81.69%{transform:translateX(0)}81.99%{transform:translateX(6px)}82.20%{transform:translateX(0)}86.99%{transform:translateX(0)}87.29%{transform:translateX(6px)}87.49%{transform:translateX(0)}92.29%{transform:translateX(0)}92.59%{transform:translateX(6px)}92.79%{transform:translateX(0)}100%{transform:translateX(0)}}
-    .fall{animation:fallk 59.647647058823516s linear infinite}
-    @keyframes fallk{0%{transform:translateY(var(--fd));animation-timing-function:cubic-bezier(.45,0,1,1)}1.51%{transform:translateY(0);animation-timing-function:ease-out}1.84%{transform:translateY(-3px);animation-timing-function:ease-in}2.18%,100%{transform:translateY(0)}}
-    .bv0{animation:bvk0 59.647647058823516s linear infinite}
-    @keyframes bvk0{0%{transform:translate(0,0);opacity:1}5.11%{transform:translate(0,0px)}5.14%{transform:translate(2px,0px)}5.39%{transform:translate(-2px,0px)}5.61%{opacity:1}5.65%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv1{animation:bvk1 59.647647058823516s linear infinite}
-    @keyframes bvk1{0%{transform:translate(0,0);opacity:1}8.88%{transform:translate(0,0px)}8.92%{transform:translate(2px,0px)}9.17%{transform:translate(-2px,0px)}9.38%{opacity:1}9.42%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv2{animation:bvk2 59.647647058823516s linear infinite}
-    @keyframes bvk2{0%{transform:translate(0,0);opacity:1}8.04%{transform:translate(0,0px)}8.08%{transform:translate(2px,0px)}8.33%{transform:translate(-2px,0px)}8.55%{opacity:1}8.58%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv3{animation:bvk3 59.647647058823516s linear infinite}
-    @keyframes bvk3{0%{transform:translate(0,0);opacity:1}12.65%{transform:translate(0,0px)}12.69%{transform:translate(2px,0px)}12.94%{transform:translate(-2px,0px)}13.16%{opacity:1}13.19%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv4{animation:bvk4 59.647647058823516s linear infinite}
-    @keyframes bvk4{0%{transform:translate(0,0);opacity:1}11.82%{transform:translate(0,0px)}11.85%{transform:translate(2px,0px)}12.10%{transform:translate(-2px,0px)}12.32%{opacity:1}12.35%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv5{animation:bvk5 59.647647058823516s linear infinite}
-    @keyframes bvk5{0%{transform:translate(0,0);opacity:1}16.43%{transform:translate(0,0px)}16.46%{transform:translate(2px,0px)}16.71%{transform:translate(-2px,0px)}16.93%{opacity:1}16.96%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv6{animation:bvk6 59.647647058823516s linear infinite}
-    @keyframes bvk6{0%{transform:translate(0,0);opacity:1}15.59%{transform:translate(0,0px)}15.62%{transform:translate(2px,0px)}15.87%{transform:translate(-2px,0px)}16.09%{opacity:1}16.12%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv7{animation:bvk7 59.647647058823516s linear infinite}
-    @keyframes bvk7{0%{transform:translate(0,0);opacity:1}20.20%{transform:translate(0,0px)}20.23%{transform:translate(2px,0px)}20.48%{transform:translate(-2px,0px)}20.70%{opacity:1}20.73%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv8{animation:bvk8 59.647647058823516s linear infinite}
-    @keyframes bvk8{0%{transform:translate(0,0);opacity:1}19.36%{transform:translate(0,0px)}19.39%{transform:translate(2px,0px)}19.64%{transform:translate(-2px,0px)}19.86%{opacity:1}19.90%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv9{animation:bvk9 59.647647058823516s linear infinite}
-    @keyframes bvk9{0%{transform:translate(0,0);opacity:1}23.97%{transform:translate(0,0px)}24.00%{transform:translate(2px,0px)}24.26%{transform:translate(-2px,0px)}24.47%{opacity:1}24.51%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv10{animation:bvk10 59.647647058823516s linear infinite}
-    @keyframes bvk10{0%{transform:translate(0,0);opacity:1}23.13%{transform:translate(0,0px)}23.17%{transform:translate(2px,0px)}23.42%{transform:translate(-2px,0px)}23.63%{opacity:1}23.67%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv11{animation:bvk11 59.647647058823516s linear infinite}
-    @keyframes bvk11{0%{transform:translate(0,0);opacity:1}27.74%{transform:translate(0,0px)}27.78%{transform:translate(2px,0px)}28.03%{transform:translate(-2px,0px)}28.25%{opacity:1}28.28%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv12{animation:bvk12 59.647647058823516s linear infinite}
-    @keyframes bvk12{0%{transform:translate(0,0);opacity:1}26.90%{transform:translate(0,0px)}26.94%{transform:translate(2px,0px)}27.19%{transform:translate(-2px,0px)}27.41%{opacity:1}27.44%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv13{animation:bvk13 59.647647058823516s linear infinite}
-    @keyframes bvk13{0%{transform:translate(0,0);opacity:1}30.68%{transform:translate(0,0px)}30.71%{transform:translate(2px,0px)}30.96%{transform:translate(-2px,0px)}31.18%{opacity:1}31.21%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv14{animation:bvk14 59.647647058823516s linear infinite}
-    @keyframes bvk14{0%{transform:translate(0,0);opacity:1}28.15%{opacity:1}28.18%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv15{animation:bvk15 59.647647058823516s linear infinite}
-    @keyframes bvk15{0%{transform:translate(0,0);opacity:1}28.15%{opacity:1}28.18%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv16{animation:bvk16 59.647647058823516s linear infinite}
-    @keyframes bvk16{0%{transform:translate(0,0);opacity:1}34.45%{transform:translate(0,0px)}34.48%{transform:translate(2px,0px)}34.73%{transform:translate(-2px,0px)}34.95%{opacity:1}34.98%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv17{animation:bvk17 59.647647058823516s linear infinite}
-    @keyframes bvk17{0%{transform:translate(0,0);opacity:1}33.61%{transform:translate(0,0px)}33.64%{transform:translate(2px,0px)}33.90%{transform:translate(-2px,0px)}34.11%{opacity:1}34.15%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv18{animation:bvk18 59.647647058823516s linear infinite}
-    @keyframes bvk18{0%{transform:translate(0,0);opacity:1}37.38%{transform:translate(0,0px)}37.42%{transform:translate(2px,0px)}37.67%{transform:translate(-2px,0px)}37.89%{opacity:1}37.92%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv19{animation:bvk19 59.647647058823516s linear infinite}
-    @keyframes bvk19{0%{transform:translate(0,0);opacity:1}40.32%{opacity:1}40.35%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv20{animation:bvk20 59.647647058823516s linear infinite}
-    @keyframes bvk20{0%{transform:translate(0,0);opacity:1}40.60%{transform:translate(0,0px)}41.02%{transform:translate(0,9px)}41.99%{transform:translate(0,9px)}42.03%{transform:translate(2px,9px)}42.28%{transform:translate(-2px,9px)}42.50%{opacity:1}42.53%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv21{animation:bvk21 59.647647058823516s linear infinite}
-    @keyframes bvk21{0%{transform:translate(0,0);opacity:1}40.60%{transform:translate(0,0px)}41.02%{transform:translate(0,9px)}41.15%{transform:translate(0,9px)}41.19%{transform:translate(2px,9px)}41.44%{transform:translate(-2px,9px)}41.66%{opacity:1}41.69%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv22{animation:bvk22 59.647647058823516s linear infinite}
-    @keyframes bvk22{0%{transform:translate(0,0);opacity:1}40.32%{transform:translate(0,0px)}40.35%{transform:translate(2px,0px)}40.60%{transform:translate(-2px,0px)}40.82%{opacity:1}40.85%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv23{animation:bvk23 59.647647058823516s linear infinite}
-    @keyframes bvk23{0%{transform:translate(0,0);opacity:1}40.32%{opacity:1}40.35%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv24{animation:bvk24 59.647647058823516s linear infinite}
-    @keyframes bvk24{0%{transform:translate(0,0);opacity:1}40.32%{opacity:1}40.35%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv25{animation:bvk25 59.647647058823516s linear infinite}
-    @keyframes bvk25{0%{transform:translate(0,0);opacity:1}40.60%{transform:translate(0,0px)}41.02%{transform:translate(0,18px)}46.60%{transform:translate(0,18px)}46.64%{transform:translate(2px,18px)}46.89%{transform:translate(-2px,18px)}47.11%{opacity:1}47.14%,100%{opacity:0;transform:translate(0,18px)}}
-    .bv26{animation:bvk26 59.647647058823516s linear infinite}
-    @keyframes bvk26{0%{transform:translate(0,0);opacity:1}40.60%{transform:translate(0,0px)}41.02%{transform:translate(0,18px)}45.76%{transform:translate(0,18px)}45.80%{transform:translate(2px,18px)}46.05%{transform:translate(-2px,18px)}46.27%{opacity:1}46.30%,100%{opacity:0;transform:translate(0,18px)}}
-    .bv27{animation:bvk27 59.647647058823516s linear infinite}
-    @keyframes bvk27{0%{transform:translate(0,0);opacity:1}40.60%{transform:translate(0,0px)}41.02%{transform:translate(0,18px)}44.93%{transform:translate(0,18px)}44.96%{transform:translate(2px,18px)}45.21%{transform:translate(-2px,18px)}45.43%{opacity:1}45.46%,100%{opacity:0;transform:translate(0,18px)}}
-    .bv28{animation:bvk28 59.647647058823516s linear infinite}
-    @keyframes bvk28{0%{transform:translate(0,0);opacity:1}40.32%{opacity:1}40.35%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv29{animation:bvk29 59.647647058823516s linear infinite}
-    @keyframes bvk29{0%{transform:translate(0,0);opacity:1}40.60%{transform:translate(0,0px)}41.02%{transform:translate(0,9px)}50.38%{transform:translate(0,9px)}50.41%{transform:translate(2px,9px)}50.66%{transform:translate(-2px,9px)}50.88%{opacity:1}50.91%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv30{animation:bvk30 59.647647058823516s linear infinite}
-    @keyframes bvk30{0%{transform:translate(0,0);opacity:1}40.60%{transform:translate(0,0px)}41.02%{transform:translate(0,9px)}49.54%{transform:translate(0,9px)}49.57%{transform:translate(2px,9px)}49.82%{transform:translate(-2px,9px)}50.04%{opacity:1}50.07%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv31{animation:bvk31 59.647647058823516s linear infinite}
-    @keyframes bvk31{0%{transform:translate(0,0);opacity:1}40.60%{transform:translate(0,0px)}41.02%{transform:translate(0,9px)}44.37%{opacity:1}44.40%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv32{animation:bvk32 59.647647058823516s linear infinite}
-    @keyframes bvk32{0%{transform:translate(0,0);opacity:1}40.60%{transform:translate(0,0px)}41.02%{transform:translate(0,9px)}44.37%{opacity:1}44.40%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv33{animation:bvk33 59.647647058823516s linear infinite}
-    @keyframes bvk33{0%{transform:translate(0,0);opacity:1}53.31%{transform:translate(0,0px)}53.34%{transform:translate(2px,0px)}53.59%{transform:translate(-2px,0px)}53.81%{opacity:1}53.85%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv34{animation:bvk34 59.647647058823516s linear infinite}
-    @keyframes bvk34{0%{transform:translate(0,0);opacity:1}52.48%{opacity:1}52.52%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv35{animation:bvk35 59.647647058823516s linear infinite}
-    @keyframes bvk35{0%{transform:translate(0,0);opacity:1}52.48%{opacity:1}52.52%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv36{animation:bvk36 59.647647058823516s linear infinite}
-    @keyframes bvk36{0%{transform:translate(0,0);opacity:1}52.48%{opacity:1}52.52%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv37{animation:bvk37 59.647647058823516s linear infinite}
-    @keyframes bvk37{0%{transform:translate(0,0);opacity:1}52.77%{transform:translate(0,0px)}53.19%{transform:translate(0,9px)}57.08%{transform:translate(0,9px)}57.11%{transform:translate(2px,9px)}57.37%{transform:translate(-2px,9px)}57.58%{opacity:1}57.62%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv38{animation:bvk38 59.647647058823516s linear infinite}
-    @keyframes bvk38{0%{transform:translate(0,0);opacity:1}52.77%{transform:translate(0,0px)}53.19%{transform:translate(0,9px)}56.24%{transform:translate(0,9px)}56.28%{transform:translate(2px,9px)}56.53%{transform:translate(-2px,9px)}56.75%{opacity:1}56.78%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv39{animation:bvk39 59.647647058823516s linear infinite}
-    @keyframes bvk39{0%{transform:translate(0,0);opacity:1}60.02%{transform:translate(0,0px)}60.05%{transform:translate(2px,0px)}60.30%{transform:translate(-2px,0px)}60.52%{opacity:1}60.55%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv40{animation:bvk40 59.647647058823516s linear infinite}
-    @keyframes bvk40{0%{transform:translate(0,0);opacity:1}56.56%{opacity:1}56.59%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv41{animation:bvk41 59.647647058823516s linear infinite}
-    @keyframes bvk41{0%{transform:translate(0,0);opacity:1}32.44%{opacity:1}32.47%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv42{animation:bvk42 59.647647058823516s linear infinite}
-    @keyframes bvk42{0%{transform:translate(0,0);opacity:1}32.72%{transform:translate(0,0px)}33.14%{transform:translate(0,9px)}56.56%{opacity:1}56.59%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv43{animation:bvk43 59.647647058823516s linear infinite}
-    @keyframes bvk43{0%{transform:translate(0,0);opacity:1}8.27%{opacity:1}8.31%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv44{animation:bvk44 59.647647058823516s linear infinite}
-    @keyframes bvk44{0%{transform:translate(0,0);opacity:1}8.27%{opacity:1}8.31%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv45{animation:bvk45 59.647647058823516s linear infinite}
-    @keyframes bvk45{0%{transform:translate(0,0);opacity:1}63.79%{transform:translate(0,0px)}63.82%{transform:translate(2px,0px)}64.07%{transform:translate(-2px,0px)}64.29%{opacity:1}64.32%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv46{animation:bvk46 59.647647058823516s linear infinite}
-    @keyframes bvk46{0%{transform:translate(0,0);opacity:1}32.44%{opacity:1}32.47%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv47{animation:bvk47 59.647647058823516s linear infinite}
-    @keyframes bvk47{0%{transform:translate(0,0);opacity:1}32.44%{opacity:1}32.47%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv48{animation:bvk48 59.647647058823516s linear infinite}
-    @keyframes bvk48{0%{transform:translate(0,0);opacity:1}32.44%{opacity:1}32.47%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv49{animation:bvk49 59.647647058823516s linear infinite}
-    @keyframes bvk49{0%{transform:translate(0,0);opacity:1}32.72%{transform:translate(0,0px)}33.14%{transform:translate(0,27px)}62.95%{transform:translate(0,27px)}62.98%{transform:translate(2px,27px)}63.23%{transform:translate(-2px,27px)}63.45%{opacity:1}63.49%,100%{opacity:0;transform:translate(0,27px)}}
-    .bv50{animation:bvk50 59.647647058823516s linear infinite}
-    @keyframes bvk50{0%{transform:translate(0,0);opacity:1}67.56%{transform:translate(0,0px)}67.59%{transform:translate(2px,0px)}67.84%{transform:translate(-2px,0px)}68.06%{opacity:1}68.10%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv51{animation:bvk51 59.647647058823516s linear infinite}
-    @keyframes bvk51{0%{transform:translate(0,0);opacity:1}66.72%{transform:translate(0,0px)}66.75%{transform:translate(2px,0px)}67.01%{transform:translate(-2px,0px)}67.22%{opacity:1}67.26%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv52{animation:bvk52 59.647647058823516s linear infinite}
-    @keyframes bvk52{0%{transform:translate(0,0);opacity:1}70.49%{transform:translate(0,0px)}70.53%{transform:translate(2px,0px)}70.78%{transform:translate(-2px,0px)}71.00%{opacity:1}71.03%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv53{animation:bvk53 59.647647058823516s linear infinite}
-    @keyframes bvk53{0%{transform:translate(0,0);opacity:1}16.39%{opacity:1}16.43%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv54{animation:bvk54 59.647647058823516s linear infinite}
-    @keyframes bvk54{0%{transform:translate(0,0);opacity:1}16.39%{opacity:1}16.43%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv55{animation:bvk55 59.647647058823516s linear infinite}
-    @keyframes bvk55{0%{transform:translate(0,0);opacity:1}16.39%{opacity:1}16.43%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv56{animation:bvk56 59.647647058823516s linear infinite}
-    @keyframes bvk56{0%{transform:translate(0,0);opacity:1}16.68%{transform:translate(0,0px)}17.10%{transform:translate(0,27px)}24.44%{opacity:1}24.47%,100%{opacity:0;transform:translate(0,27px)}}
-    .bv57{animation:bvk57 59.647647058823516s linear infinite}
-    @keyframes bvk57{0%{transform:translate(0,0);opacity:1}16.68%{transform:translate(0,0px)}17.10%{transform:translate(0,27px)}24.44%{opacity:1}24.47%,100%{opacity:0;transform:translate(0,27px)}}
-    .bv58{animation:bvk58 59.647647058823516s linear infinite}
-    @keyframes bvk58{0%{transform:translate(0,0);opacity:1}73.43%{transform:translate(0,0px)}73.46%{transform:translate(2px,0px)}73.71%{transform:translate(-2px,0px)}73.93%{opacity:1}73.96%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv59{animation:bvk59 59.647647058823516s linear infinite}
-    @keyframes bvk59{0%{transform:translate(0,0);opacity:1}60.70%{opacity:1}60.73%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv60{animation:bvk60 59.647647058823516s linear infinite}
-    @keyframes bvk60{0%{transform:translate(0,0);opacity:1}16.39%{opacity:1}16.43%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv61{animation:bvk61 59.647647058823516s linear infinite}
-    @keyframes bvk61{0%{transform:translate(0,0);opacity:1}16.68%{transform:translate(0,0px)}17.10%{transform:translate(0,9px)}24.44%{opacity:1}24.47%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv62{animation:bvk62 59.647647058823516s linear infinite}
-    @keyframes bvk62{0%{transform:translate(0,0);opacity:1}60.70%{opacity:1}60.73%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv63{animation:bvk63 59.647647058823516s linear infinite}
-    @keyframes bvk63{0%{transform:translate(0,0);opacity:1}60.70%{opacity:1}60.73%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv64{animation:bvk64 59.647647058823516s linear infinite}
-    @keyframes bvk64{0%{transform:translate(0,0);opacity:1}20.46%{opacity:1}20.50%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv65{animation:bvk65 59.647647058823516s linear infinite}
-    @keyframes bvk65{0%{transform:translate(0,0);opacity:1}20.46%{opacity:1}20.50%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv66{animation:bvk66 59.647647058823516s linear infinite}
-    @keyframes bvk66{0%{transform:translate(0,0);opacity:1}20.46%{opacity:1}20.50%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv67{animation:bvk67 59.647647058823516s linear infinite}
-    @keyframes bvk67{0%{transform:translate(0,0);opacity:1}72.79%{opacity:1}72.83%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv68{animation:bvk68 59.647647058823516s linear infinite}
-    @keyframes bvk68{0%{transform:translate(0,0);opacity:1}12.46%{opacity:1}12.50%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv69{animation:bvk69 59.647647058823516s linear infinite}
-    @keyframes bvk69{0%{transform:translate(0,0);opacity:1}12.75%{transform:translate(0,0px)}13.17%{transform:translate(0,9px)}60.70%{opacity:1}60.73%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv70{animation:bvk70 59.647647058823516s linear infinite}
-    @keyframes bvk70{0%{transform:translate(0,0);opacity:1}12.75%{transform:translate(0,0px)}13.17%{transform:translate(0,9px)}60.98%{transform:translate(0,9px)}61.40%{transform:translate(0,18px)}72.79%{opacity:1}72.83%,100%{opacity:0;transform:translate(0,18px)}}
-    .bv71{animation:bvk71 59.647647058823516s linear infinite}
-    @keyframes bvk71{0%{transform:translate(0,0);opacity:1}12.46%{opacity:1}12.50%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv72{animation:bvk72 59.647647058823516s linear infinite}
-    @keyframes bvk72{0%{transform:translate(0,0);opacity:1}12.46%{opacity:1}12.50%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv73{animation:bvk73 59.647647058823516s linear infinite}
-    @keyframes bvk73{0%{transform:translate(0,0);opacity:1}12.46%{opacity:1}12.50%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv74{animation:bvk74 59.647647058823516s linear infinite}
-    @keyframes bvk74{0%{transform:translate(0,0);opacity:1}36.65%{opacity:1}36.69%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv75{animation:bvk75 59.647647058823516s linear infinite}
-    @keyframes bvk75{0%{transform:translate(0,0);opacity:1}12.46%{opacity:1}12.50%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv76{animation:bvk76 59.647647058823516s linear infinite}
-    @keyframes bvk76{0%{transform:translate(0,0);opacity:1}12.75%{transform:translate(0,0px)}13.17%{transform:translate(0,9px)}36.94%{transform:translate(0,9px)}37.36%{transform:translate(0,18px)}68.82%{opacity:1}68.85%,100%{opacity:0;transform:translate(0,18px)}}
-    .bv77{animation:bvk77 59.647647058823516s linear infinite}
-    @keyframes bvk77{0%{transform:translate(0,0);opacity:1}36.65%{opacity:1}36.69%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv78{animation:bvk78 59.647647058823516s linear infinite}
-    @keyframes bvk78{0%{transform:translate(0,0);opacity:1}36.65%{opacity:1}36.69%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv79{animation:bvk79 59.647647058823516s linear infinite}
-    @keyframes bvk79{0%{transform:translate(0,0);opacity:1}36.94%{transform:translate(0,0px)}37.36%{transform:translate(0,18px)}68.82%{opacity:1}68.85%,100%{opacity:0;transform:translate(0,18px)}}
-    .bv80{animation:bvk80 59.647647058823516s linear infinite}
-    @keyframes bvk80{0%{transform:translate(0,0);opacity:1}36.94%{transform:translate(0,0px)}37.36%{transform:translate(0,18px)}69.10%{transform:translate(0,18px)}69.52%{transform:translate(0,27px)}76.89%{opacity:1}76.92%,100%{opacity:0;transform:translate(0,27px)}}
-    .bv81{animation:bvk81 59.647647058823516s linear infinite}
-    @keyframes bvk81{0%{transform:translate(0,0);opacity:1}36.94%{transform:translate(0,0px)}37.36%{transform:translate(0,18px)}69.10%{transform:translate(0,18px)}69.52%{transform:translate(0,27px)}76.89%{opacity:1}76.92%,100%{opacity:0;transform:translate(0,27px)}}
-    .bv82{animation:bvk82 59.647647058823516s linear infinite}
-    @keyframes bvk82{0%{transform:translate(0,0);opacity:1}36.65%{opacity:1}36.69%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv83{animation:bvk83 59.647647058823516s linear infinite}
-    @keyframes bvk83{0%{transform:translate(0,0);opacity:1}48.77%{opacity:1}48.81%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv84{animation:bvk84 59.647647058823516s linear infinite}
-    @keyframes bvk84{0%{transform:translate(0,0);opacity:1}48.77%{opacity:1}48.81%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv85{animation:bvk85 59.647647058823516s linear infinite}
-    @keyframes bvk85{0%{transform:translate(0,0);opacity:1}49.06%{transform:translate(0,0px)}49.48%{transform:translate(0,9px)}76.36%{transform:translate(0,9px)}76.39%{transform:translate(2px,9px)}76.65%{transform:translate(-2px,9px)}76.86%{opacity:1}76.90%,100%{opacity:0;transform:translate(0,9px)}}
-    .bv86{animation:bvk86 59.647647058823516s linear infinite}
-    @keyframes bvk86{0%{transform:translate(0,0);opacity:1}64.91%{opacity:1}64.95%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv87{animation:bvk87 59.647647058823516s linear infinite}
-    @keyframes bvk87{0%{transform:translate(0,0);opacity:1}64.91%{opacity:1}64.95%,100%{opacity:0;transform:translate(0,0px)}}
-    .bv88{animation:bvk88 59.647647058823516s linear infinite}
-    @keyframes bvk88{0%{transform:translate(0,0);opacity:1}64.91%{opacity:1}64.95%,100%{opacity:0;transform:translate(0,0px)}}
-    .fk0{animation:fkk0 59.647647058823516s linear infinite}
-    @keyframes fkk0{0%,5.61%{opacity:0;transform:translate(0,0)}5.65%{opacity:1}6.15%{transform:translate(var(--fx),var(--fy2))}6.82%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk1{animation:fkk1 59.647647058823516s linear infinite}
-    @keyframes fkk1{0%,8.55%{opacity:0;transform:translate(0,0)}8.58%{opacity:1}9.08%{transform:translate(var(--fx),var(--fy2))}9.75%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk2{animation:fkk2 59.647647058823516s linear infinite}
-    @keyframes fkk2{0%,9.38%{opacity:0;transform:translate(0,0)}9.42%{opacity:1}9.92%{transform:translate(var(--fx),var(--fy2))}10.59%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk3{animation:fkk3 59.647647058823516s linear infinite}
-    @keyframes fkk3{0%,12.32%{opacity:0;transform:translate(0,0)}12.35%{opacity:1}12.85%{transform:translate(var(--fx),var(--fy2))}13.53%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk4{animation:fkk4 59.647647058823516s linear infinite}
-    @keyframes fkk4{0%,13.16%{opacity:0;transform:translate(0,0)}13.19%{opacity:1}13.69%{transform:translate(var(--fx),var(--fy2))}14.36%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk5{animation:fkk5 59.647647058823516s linear infinite}
-    @keyframes fkk5{0%,16.09%{opacity:0;transform:translate(0,0)}16.12%{opacity:1}16.63%{transform:translate(var(--fx),var(--fy2))}17.30%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk6{animation:fkk6 59.647647058823516s linear infinite}
-    @keyframes fkk6{0%,16.93%{opacity:0;transform:translate(0,0)}16.96%{opacity:1}17.47%{transform:translate(var(--fx),var(--fy2))}18.14%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk7{animation:fkk7 59.647647058823516s linear infinite}
-    @keyframes fkk7{0%,19.86%{opacity:0;transform:translate(0,0)}19.90%{opacity:1}20.40%{transform:translate(var(--fx),var(--fy2))}21.07%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk8{animation:fkk8 59.647647058823516s linear infinite}
-    @keyframes fkk8{0%,20.70%{opacity:0;transform:translate(0,0)}20.73%{opacity:1}21.24%{transform:translate(var(--fx),var(--fy2))}21.91%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk9{animation:fkk9 59.647647058823516s linear infinite}
-    @keyframes fkk9{0%,23.63%{opacity:0;transform:translate(0,0)}23.67%{opacity:1}24.17%{transform:translate(var(--fx),var(--fy2))}24.84%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk10{animation:fkk10 59.647647058823516s linear infinite}
-    @keyframes fkk10{0%,24.47%{opacity:0;transform:translate(0,0)}24.51%{opacity:1}25.01%{transform:translate(var(--fx),var(--fy2))}25.68%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk11{animation:fkk11 59.647647058823516s linear infinite}
-    @keyframes fkk11{0%,27.41%{opacity:0;transform:translate(0,0)}27.44%{opacity:1}27.94%{transform:translate(var(--fx),var(--fy2))}28.61%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk12{animation:fkk12 59.647647058823516s linear infinite}
-    @keyframes fkk12{0%,28.25%{opacity:0;transform:translate(0,0)}28.28%{opacity:1}28.78%{transform:translate(var(--fx),var(--fy2))}29.45%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk13{animation:fkk13 59.647647058823516s linear infinite}
-    @keyframes fkk13{0%,31.18%{opacity:0;transform:translate(0,0)}31.21%{opacity:1}31.72%{transform:translate(var(--fx),var(--fy2))}32.39%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk14{animation:fkk14 59.647647058823516s linear infinite}
-    @keyframes fkk14{0%,34.11%{opacity:0;transform:translate(0,0)}34.15%{opacity:1}34.65%{transform:translate(var(--fx),var(--fy2))}35.32%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk15{animation:fkk15 59.647647058823516s linear infinite}
-    @keyframes fkk15{0%,34.95%{opacity:0;transform:translate(0,0)}34.98%{opacity:1}35.49%{transform:translate(var(--fx),var(--fy2))}36.16%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk16{animation:fkk16 59.647647058823516s linear infinite}
-    @keyframes fkk16{0%,37.89%{opacity:0;transform:translate(0,0)}37.92%{opacity:1}38.42%{transform:translate(var(--fx),var(--fy2))}39.09%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk17{animation:fkk17 59.647647058823516s linear infinite}
-    @keyframes fkk17{0%,40.82%{opacity:0;transform:translate(0,0)}40.85%{opacity:1}41.36%{transform:translate(var(--fx),var(--fy2))}42.03%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk18{animation:fkk18 59.647647058823516s linear infinite}
-    @keyframes fkk18{0%,41.66%{opacity:0;transform:translate(0,0)}41.69%{opacity:1}42.19%{transform:translate(var(--fx),var(--fy2))}42.86%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk19{animation:fkk19 59.647647058823516s linear infinite}
-    @keyframes fkk19{0%,42.50%{opacity:0;transform:translate(0,0)}42.53%{opacity:1}43.03%{transform:translate(var(--fx),var(--fy2))}43.70%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk20{animation:fkk20 59.647647058823516s linear infinite}
-    @keyframes fkk20{0%,45.43%{opacity:0;transform:translate(0,0)}45.46%{opacity:1}45.97%{transform:translate(var(--fx),var(--fy2))}46.64%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk21{animation:fkk21 59.647647058823516s linear infinite}
-    @keyframes fkk21{0%,46.27%{opacity:0;transform:translate(0,0)}46.30%{opacity:1}46.80%{transform:translate(var(--fx),var(--fy2))}47.47%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk22{animation:fkk22 59.647647058823516s linear infinite}
-    @keyframes fkk22{0%,47.11%{opacity:0;transform:translate(0,0)}47.14%{opacity:1}47.64%{transform:translate(var(--fx),var(--fy2))}48.31%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk23{animation:fkk23 59.647647058823516s linear infinite}
-    @keyframes fkk23{0%,50.04%{opacity:0;transform:translate(0,0)}50.07%{opacity:1}50.58%{transform:translate(var(--fx),var(--fy2))}51.25%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk24{animation:fkk24 59.647647058823516s linear infinite}
-    @keyframes fkk24{0%,50.88%{opacity:0;transform:translate(0,0)}50.91%{opacity:1}51.41%{transform:translate(var(--fx),var(--fy2))}52.09%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk25{animation:fkk25 59.647647058823516s linear infinite}
-    @keyframes fkk25{0%,53.81%{opacity:0;transform:translate(0,0)}53.85%{opacity:1}54.35%{transform:translate(var(--fx),var(--fy2))}55.02%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk26{animation:fkk26 59.647647058823516s linear infinite}
-    @keyframes fkk26{0%,56.75%{opacity:0;transform:translate(0,0)}56.78%{opacity:1}57.28%{transform:translate(var(--fx),var(--fy2))}57.95%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk27{animation:fkk27 59.647647058823516s linear infinite}
-    @keyframes fkk27{0%,57.58%{opacity:0;transform:translate(0,0)}57.62%{opacity:1}58.12%{transform:translate(var(--fx),var(--fy2))}58.79%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk28{animation:fkk28 59.647647058823516s linear infinite}
-    @keyframes fkk28{0%,60.52%{opacity:0;transform:translate(0,0)}60.55%{opacity:1}61.05%{transform:translate(var(--fx),var(--fy2))}61.73%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk29{animation:fkk29 59.647647058823516s linear infinite}
-    @keyframes fkk29{0%,63.45%{opacity:0;transform:translate(0,0)}63.49%{opacity:1}63.99%{transform:translate(var(--fx),var(--fy2))}64.66%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk30{animation:fkk30 59.647647058823516s linear infinite}
-    @keyframes fkk30{0%,64.29%{opacity:0;transform:translate(0,0)}64.32%{opacity:1}64.83%{transform:translate(var(--fx),var(--fy2))}65.50%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk31{animation:fkk31 59.647647058823516s linear infinite}
-    @keyframes fkk31{0%,67.22%{opacity:0;transform:translate(0,0)}67.26%{opacity:1}67.76%{transform:translate(var(--fx),var(--fy2))}68.43%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk32{animation:fkk32 59.647647058823516s linear infinite}
-    @keyframes fkk32{0%,68.06%{opacity:0;transform:translate(0,0)}68.10%{opacity:1}68.60%{transform:translate(var(--fx),var(--fy2))}69.27%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk33{animation:fkk33 59.647647058823516s linear infinite}
-    @keyframes fkk33{0%,71.00%{opacity:0;transform:translate(0,0)}71.03%{opacity:1}71.53%{transform:translate(var(--fx),var(--fy2))}72.20%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk34{animation:fkk34 59.647647058823516s linear infinite}
-    @keyframes fkk34{0%,73.93%{opacity:0;transform:translate(0,0)}73.96%{opacity:1}74.47%{transform:translate(var(--fx),var(--fy2))}75.14%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .fk35{animation:fkk35 59.647647058823516s linear infinite}
-    @keyframes fkk35{0%,76.86%{opacity:0;transform:translate(0,0)}76.90%{opacity:1}77.40%{transform:translate(var(--fx),var(--fy2))}78.07%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
-    .msx0{animation:msxk0 59.647647058823516s linear infinite}
-    @keyframes msxk0{0%,5.00%{transform:translateX(0);opacity:0}5.03%{opacity:1}8.31%{transform:translateX(598px);opacity:1}8.36%,100%{transform:translateX(598px);opacity:0}}
-    .msy0{animation:msyk0 59.647647058823516s linear infinite}
-    @keyframes msyk0{0%,5.03%{transform:translateY(0)}6.67%{transform:translateY(-120px)}8.31%,100%{transform:translateY(-27px)}}
-    .msr0{animation:msrk0 59.647647058823516s linear infinite}
-    @keyframes msrk0{0%,5.03%{transform:rotate(0deg)}8.31%,100%{transform:rotate(220deg)}}
-    .msx1{animation:msxk1 59.647647058823516s linear infinite}
-    @keyframes msxk1{0%,9.02%{transform:translateX(0);opacity:0}9.05%{opacity:1}12.50%{transform:translateX(668px);opacity:1}12.55%,100%{transform:translateX(668px);opacity:0}}
-    .msy1{animation:msyk1 59.647647058823516s linear infinite}
-    @keyframes msyk1{0%,9.05%{transform:translateY(0)}10.78%{transform:translateY(-120px)}12.50%,100%{transform:translateY(9px)}}
-    .msr1{animation:msrk1 59.647647058823516s linear infinite}
-    @keyframes msrk1{0%,9.05%{transform:rotate(0deg)}12.50%,100%{transform:rotate(220deg)}}
-    .msx2{animation:msxk2 59.647647058823516s linear infinite}
-    @keyframes msxk2{0%,13.04%{transform:translateX(0);opacity:0}13.08%{opacity:1}16.43%{transform:translateX(628px);opacity:1}16.48%,100%{transform:translateX(628px);opacity:0}}
-    .msy2{animation:msyk2 59.647647058823516s linear infinite}
-    @keyframes msyk2{0%,13.08%{transform:translateY(0)}14.75%{transform:translateY(-120px)}16.43%,100%{transform:translateY(0px)}}
-    .msr2{animation:msrk2 59.647647058823516s linear infinite}
-    @keyframes msrk2{0%,13.08%{transform:rotate(0deg)}16.43%,100%{transform:rotate(220deg)}}
-    .msx3{animation:msxk3 59.647647058823516s linear infinite}
-    @keyframes msxk3{0%,17.07%{transform:translateX(0);opacity:0}17.10%{opacity:1}20.50%{transform:translateX(648px);opacity:1}20.55%,100%{transform:translateX(648px);opacity:0}}
-    .msy3{animation:msyk3 59.647647058823516s linear infinite}
-    @keyframes msyk3{0%,17.10%{transform:translateY(0)}18.80%{transform:translateY(-120px)}20.50%,100%{transform:translateY(-9px)}}
-    .msr3{animation:msrk3 59.647647058823516s linear infinite}
-    @keyframes msrk3{0%,17.10%{transform:rotate(0deg)}20.50%,100%{transform:rotate(220deg)}}
-    .msx4{animation:msxk4 59.647647058823516s linear infinite}
-    @keyframes msxk4{0%,21.09%{transform:translateX(0);opacity:0}21.12%{opacity:1}24.47%{transform:translateX(628px);opacity:1}24.52%,100%{transform:translateX(628px);opacity:0}}
-    .msy4{animation:msyk4 59.647647058823516s linear infinite}
-    @keyframes msyk4{0%,21.12%{transform:translateY(0)}22.80%{transform:translateY(-120px)}24.47%,100%{transform:translateY(0px)}}
-    .msr4{animation:msrk4 59.647647058823516s linear infinite}
-    @keyframes msrk4{0%,21.12%{transform:rotate(0deg)}24.47%,100%{transform:rotate(220deg)}}
-    .msx5{animation:msxk5 59.647647058823516s linear infinite}
-    @keyframes msxk5{0%,25.11%{transform:translateX(0);opacity:0}25.15%{opacity:1}28.18%{transform:translateX(498px);opacity:1}28.23%,100%{transform:translateX(498px);opacity:0}}
-    .msy5{animation:msyk5 59.647647058823516s linear infinite}
-    @keyframes msyk5{0%,25.15%{transform:translateY(0)}26.67%{transform:translateY(-112.25px)}28.18%,100%{transform:translateY(0px)}}
-    .msr5{animation:msrk5 59.647647058823516s linear infinite}
-    @keyframes msrk5{0%,25.15%{transform:rotate(0deg)}28.18%,100%{transform:rotate(220deg)}}
-    .msx6{animation:msxk6 59.647647058823516s linear infinite}
-    @keyframes msxk6{0%,29.14%{transform:translateX(0);opacity:0}29.17%{opacity:1}32.47%{transform:translateX(608px);opacity:1}32.52%,100%{transform:translateX(608px);opacity:0}}
-    .msy6{animation:msyk6 59.647647058823516s linear infinite}
-    @keyframes msyk6{0%,29.17%{transform:translateY(0)}30.82%{transform:translateY(-120px)}32.47%,100%{transform:translateY(0px)}}
-    .msr6{animation:msrk6 59.647647058823516s linear infinite}
-    @keyframes msrk6{0%,29.17%{transform:rotate(0deg)}32.47%,100%{transform:rotate(220deg)}}
-    .msx7{animation:msxk7 59.647647058823516s linear infinite}
-    @keyframes msxk7{0%,33.16%{transform:translateX(0);opacity:0}33.19%{opacity:1}36.69%{transform:translateX(688px);opacity:1}36.74%,100%{transform:translateX(688px);opacity:0}}
-    .msy7{animation:msyk7 59.647647058823516s linear infinite}
-    @keyframes msyk7{0%,33.19%{transform:translateY(0)}34.94%{transform:translateY(-120px)}36.69%,100%{transform:translateY(18px)}}
-    .msr7{animation:msrk7 59.647647058823516s linear infinite}
-    @keyframes msrk7{0%,33.19%{transform:rotate(0deg)}36.69%,100%{transform:rotate(220deg)}}
-    .msx8{animation:msxk8 59.647647058823516s linear infinite}
-    @keyframes msxk8{0%,37.19%{transform:translateX(0);opacity:0}37.22%{opacity:1}40.35%{transform:translateX(538px);opacity:1}40.40%,100%{transform:translateX(538px);opacity:0}}
-    .msy8{animation:msyk8 59.647647058823516s linear infinite}
-    @keyframes msyk8{0%,37.22%{transform:translateY(0)}38.78%{transform:translateY(-117.25px)}40.35%,100%{transform:translateY(18px)}}
-    .msr8{animation:msrk8 59.647647058823516s linear infinite}
-    @keyframes msrk8{0%,37.22%{transform:rotate(0deg)}40.35%,100%{transform:rotate(220deg)}}
-    .msx9{animation:msxk9 59.647647058823516s linear infinite}
-    @keyframes msxk9{0%,41.21%{transform:translateX(0);opacity:0}41.24%{opacity:1}44.40%{transform:translateX(548px);opacity:1}44.45%,100%{transform:translateX(548px);opacity:0}}
-    .msy9{animation:msyk9 59.647647058823516s linear infinite}
-    @keyframes msyk9{0%,41.24%{transform:translateY(0)}42.82%{transform:translateY(-118.5px)}44.40%,100%{transform:translateY(-9px)}}
-    .msr9{animation:msrk9 59.647647058823516s linear infinite}
-    @keyframes msrk9{0%,41.24%{transform:rotate(0deg)}44.40%,100%{transform:rotate(220deg)}}
-    .msx10{animation:msxk10 59.647647058823516s linear infinite}
-    @keyframes msxk10{0%,45.23%{transform:translateX(0);opacity:0}45.27%{opacity:1}48.81%{transform:translateX(708px);opacity:1}48.86%,100%{transform:translateX(708px);opacity:0}}
-    .msy10{animation:msyk10 59.647647058823516s linear infinite}
-    @keyframes msyk10{0%,45.27%{transform:translateY(0)}47.04%{transform:translateY(-120px)}48.81%,100%{transform:translateY(18px)}}
-    .msr10{animation:msrk10 59.647647058823516s linear infinite}
-    @keyframes msrk10{0%,45.27%{transform:rotate(0deg)}48.81%,100%{transform:rotate(220deg)}}
-    .msx11{animation:msxk11 59.647647058823516s linear infinite}
-    @keyframes msxk11{0%,49.26%{transform:translateX(0);opacity:0}49.29%{opacity:1}52.52%{transform:translateX(578px);opacity:1}52.57%,100%{transform:translateX(578px);opacity:0}}
-    .msy11{animation:msyk11 59.647647058823516s linear infinite}
-    @keyframes msyk11{0%,49.29%{transform:translateY(0)}50.90%{transform:translateY(-120px)}52.52%,100%{transform:translateY(18px)}}
-    .msr11{animation:msrk11 59.647647058823516s linear infinite}
-    @keyframes msrk11{0%,49.29%{transform:rotate(0deg)}52.52%,100%{transform:rotate(220deg)}}
-    .msx12{animation:msxk12 59.647647058823516s linear infinite}
-    @keyframes msxk12{0%,53.28%{transform:translateX(0);opacity:0}53.31%{opacity:1}56.59%{transform:translateX(598px);opacity:1}56.64%,100%{transform:translateX(598px);opacity:0}}
-    .msy12{animation:msyk12 59.647647058823516s linear infinite}
-    @keyframes msyk12{0%,53.31%{transform:translateY(0)}54.95%{transform:translateY(-120px)}56.59%,100%{transform:translateY(0px)}}
-    .msr12{animation:msrk12 59.647647058823516s linear infinite}
-    @keyframes msrk12{0%,53.31%{transform:rotate(0deg)}56.59%,100%{transform:rotate(220deg)}}
-    .msx13{animation:msxk13 59.647647058823516s linear infinite}
-    @keyframes msxk13{0%,57.30%{transform:translateX(0);opacity:0}57.34%{opacity:1}60.73%{transform:translateX(648px);opacity:1}60.78%,100%{transform:translateX(648px);opacity:0}}
-    .msy13{animation:msyk13 59.647647058823516s linear infinite}
-    @keyframes msyk13{0%,57.34%{transform:translateY(0)}59.03%{transform:translateY(-120px)}60.73%,100%{transform:translateY(9px)}}
-    .msr13{animation:msrk13 59.647647058823516s linear infinite}
-    @keyframes msrk13{0%,57.34%{transform:rotate(0deg)}60.73%,100%{transform:rotate(220deg)}}
-    .msx14{animation:msxk14 59.647647058823516s linear infinite}
-    @keyframes msxk14{0%,61.33%{transform:translateX(0);opacity:0}61.36%{opacity:1}64.95%{transform:translateX(728px);opacity:1}65.00%,100%{transform:translateX(728px);opacity:0}}
-    .msy14{animation:msyk14 59.647647058823516s linear infinite}
-    @keyframes msyk14{0%,61.36%{transform:translateY(0)}63.15%{transform:translateY(-120px)}64.95%,100%{transform:translateY(9px)}}
-    .msr14{animation:msrk14 59.647647058823516s linear infinite}
-    @keyframes msrk14{0%,61.36%{transform:rotate(0deg)}64.95%,100%{transform:rotate(220deg)}}
-    .msx15{animation:msxk15 59.647647058823516s linear infinite}
-    @keyframes msxk15{0%,65.35%{transform:translateX(0);opacity:0}65.38%{opacity:1}68.85%{transform:translateX(678px);opacity:1}68.90%,100%{transform:translateX(678px);opacity:0}}
-    .msy15{animation:msyk15 59.647647058823516s linear infinite}
-    @keyframes msyk15{0%,65.38%{transform:translateY(0)}67.12%{transform:translateY(-120px)}68.85%,100%{transform:translateY(18px)}}
-    .msr15{animation:msrk15 59.647647058823516s linear infinite}
-    @keyframes msrk15{0%,65.38%{transform:rotate(0deg)}68.85%,100%{transform:rotate(220deg)}}
-    .msx16{animation:msxk16 59.647647058823516s linear infinite}
-    @keyframes msxk16{0%,69.37%{transform:translateX(0);opacity:0}69.41%{opacity:1}72.83%{transform:translateX(658px);opacity:1}72.88%,100%{transform:translateX(658px);opacity:0}}
-    .msy16{animation:msyk16 59.647647058823516s linear infinite}
-    @keyframes msyk16{0%,69.41%{transform:translateY(0)}71.12%{transform:translateY(-120px)}72.83%,100%{transform:translateY(18px)}}
-    .msr16{animation:msrk16 59.647647058823516s linear infinite}
-    @keyframes msrk16{0%,69.41%{transform:rotate(0deg)}72.83%,100%{transform:rotate(220deg)}}
-    .msx17{animation:msxk17 59.647647058823516s linear infinite}
-    @keyframes msxk17{0%,73.40%{transform:translateX(0);opacity:0}73.43%{opacity:1}76.92%{transform:translateX(688px);opacity:1}76.97%,100%{transform:translateX(688px);opacity:0}}
-    .msy17{animation:msyk17 59.647647058823516s linear infinite}
-    @keyframes msyk17{0%,73.43%{transform:translateY(0)}75.18%{transform:translateY(-120px)}76.92%,100%{transform:translateY(18px)}}
-    .msr17{animation:msrk17 59.647647058823516s linear infinite}
-    @keyframes msrk17{0%,73.43%{transform:rotate(0deg)}76.92%,100%{transform:rotate(220deg)}}
-    .msx18{animation:msxk18 59.647647058823516s linear infinite}
-    @keyframes msxk18{0%,79.04%{transform:translateX(0);opacity:0}79.08%{opacity:1}82.87%{transform:translateX(812px);opacity:1}82.92%,100%{transform:translateX(812px);opacity:0}}
-    .msy18{animation:msyk18 59.647647058823516s linear infinite}
-    @keyframes msyk18{0%,79.08%{transform:translateY(0)}80.97%{transform:translateY(-120px)}82.87%,100%{transform:translateY(-82px)}}
-    .msr18{animation:msrk18 59.647647058823516s linear infinite}
-    @keyframes msrk18{0%,79.08%{transform:rotate(0deg)}82.87%,100%{transform:rotate(220deg)}}
-    .msx19{animation:msxk19 59.647647058823516s linear infinite}
-    @keyframes msxk19{0%,84.34%{transform:translateX(0);opacity:0}84.37%{opacity:1}88.16%{transform:translateX(812px);opacity:1}88.21%,100%{transform:translateX(812px);opacity:0}}
-    .msy19{animation:msyk19 59.647647058823516s linear infinite}
-    @keyframes msyk19{0%,84.37%{transform:translateY(0)}86.27%{transform:translateY(-120px)}88.16%,100%{transform:translateY(-48px)}}
-    .msr19{animation:msrk19 59.647647058823516s linear infinite}
-    @keyframes msrk19{0%,84.37%{transform:rotate(0deg)}88.16%,100%{transform:rotate(220deg)}}
-    .msx20{animation:msxk20 59.647647058823516s linear infinite}
-    @keyframes msxk20{0%,89.64%{transform:translateX(0);opacity:0}89.67%{opacity:1}93.46%{transform:translateX(812px);opacity:1}93.51%,100%{transform:translateX(812px);opacity:0}}
-    .msy20{animation:msyk20 59.647647058823516s linear infinite}
-    @keyframes msyk20{0%,89.67%{transform:translateY(0)}91.57%{transform:translateY(-120px)}93.46%,100%{transform:translateY(-8px)}}
-    .msr20{animation:msrk20 59.647647058823516s linear infinite}
-    @keyframes msrk20{0%,89.67%{transform:rotate(0deg)}93.46%,100%{transform:rotate(220deg)}}
-    .ef0{animation:efk0 59.647647058823516s linear infinite}
-    @keyframes efk0{0%,8.27%{opacity:0;transform:scale(0.3)}8.31%{opacity:1;transform:scale(1)}8.61%,100%{opacity:0;transform:scale(1.3)}}
-    .ep0{animation:epk0 59.647647058823516s linear infinite}
-    @keyframes epk0{0%,8.27%{opacity:0;transform:translate(0,0)}8.31%{opacity:1}8.81%{transform:translate(var(--px),var(--py))}9.23%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}9.31%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef1{animation:efk1 59.647647058823516s linear infinite}
-    @keyframes efk1{0%,12.46%{opacity:0;transform:scale(0.3)}12.50%{opacity:1;transform:scale(1)}12.80%,100%{opacity:0;transform:scale(1.3)}}
-    .ep1{animation:epk1 59.647647058823516s linear infinite}
-    @keyframes epk1{0%,12.46%{opacity:0;transform:translate(0,0)}12.50%{opacity:1}13.00%{transform:translate(var(--px),var(--py))}13.42%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}13.50%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef2{animation:efk2 59.647647058823516s linear infinite}
-    @keyframes efk2{0%,16.39%{opacity:0;transform:scale(0.3)}16.43%{opacity:1;transform:scale(1)}16.73%,100%{opacity:0;transform:scale(1.3)}}
-    .ep2{animation:epk2 59.647647058823516s linear infinite}
-    @keyframes epk2{0%,16.39%{opacity:0;transform:translate(0,0)}16.43%{opacity:1}16.93%{transform:translate(var(--px),var(--py))}17.35%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}17.43%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef3{animation:efk3 59.647647058823516s linear infinite}
-    @keyframes efk3{0%,20.46%{opacity:0;transform:scale(0.3)}20.50%{opacity:1;transform:scale(1)}20.80%,100%{opacity:0;transform:scale(1.3)}}
-    .ep3{animation:epk3 59.647647058823516s linear infinite}
-    @keyframes epk3{0%,20.46%{opacity:0;transform:translate(0,0)}20.50%{opacity:1}21.00%{transform:translate(var(--px),var(--py))}21.42%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}21.50%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef4{animation:efk4 59.647647058823516s linear infinite}
-    @keyframes efk4{0%,24.44%{opacity:0;transform:scale(0.3)}24.47%{opacity:1;transform:scale(1)}24.77%,100%{opacity:0;transform:scale(1.3)}}
-    .ep4{animation:epk4 59.647647058823516s linear infinite}
-    @keyframes epk4{0%,24.44%{opacity:0;transform:translate(0,0)}24.47%{opacity:1}24.98%{transform:translate(var(--px),var(--py))}25.39%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}25.48%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef5{animation:efk5 59.647647058823516s linear infinite}
-    @keyframes efk5{0%,28.15%{opacity:0;transform:scale(0.3)}28.18%{opacity:1;transform:scale(1)}28.49%,100%{opacity:0;transform:scale(1.3)}}
-    .ep5{animation:epk5 59.647647058823516s linear infinite}
-    @keyframes epk5{0%,28.15%{opacity:0;transform:translate(0,0)}28.18%{opacity:1}28.69%{transform:translate(var(--px),var(--py))}29.11%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}29.19%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef6{animation:efk6 59.647647058823516s linear infinite}
-    @keyframes efk6{0%,32.44%{opacity:0;transform:scale(0.3)}32.47%{opacity:1;transform:scale(1)}32.77%,100%{opacity:0;transform:scale(1.3)}}
-    .ep6{animation:epk6 59.647647058823516s linear infinite}
-    @keyframes epk6{0%,32.44%{opacity:0;transform:translate(0,0)}32.47%{opacity:1}32.97%{transform:translate(var(--px),var(--py))}33.39%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}33.48%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef7{animation:efk7 59.647647058823516s linear infinite}
-    @keyframes efk7{0%,36.65%{opacity:0;transform:scale(0.3)}36.69%{opacity:1;transform:scale(1)}36.99%,100%{opacity:0;transform:scale(1.3)}}
-    .ep7{animation:epk7 59.647647058823516s linear infinite}
-    @keyframes epk7{0%,36.65%{opacity:0;transform:translate(0,0)}36.69%{opacity:1}37.19%{transform:translate(var(--px),var(--py))}37.61%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}37.69%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef8{animation:efk8 59.647647058823516s linear infinite}
-    @keyframes efk8{0%,40.32%{opacity:0;transform:scale(0.3)}40.35%{opacity:1;transform:scale(1)}40.65%,100%{opacity:0;transform:scale(1.3)}}
-    .ep8{animation:epk8 59.647647058823516s linear infinite}
-    @keyframes epk8{0%,40.32%{opacity:0;transform:translate(0,0)}40.35%{opacity:1}40.85%{transform:translate(var(--px),var(--py))}41.27%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}41.36%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef9{animation:efk9 59.647647058823516s linear infinite}
-    @keyframes efk9{0%,44.37%{opacity:0;transform:scale(0.3)}44.40%{opacity:1;transform:scale(1)}44.70%,100%{opacity:0;transform:scale(1.3)}}
-    .ep9{animation:epk9 59.647647058823516s linear infinite}
-    @keyframes epk9{0%,44.37%{opacity:0;transform:translate(0,0)}44.40%{opacity:1}44.90%{transform:translate(var(--px),var(--py))}45.32%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}45.40%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef10{animation:efk10 59.647647058823516s linear infinite}
-    @keyframes efk10{0%,48.77%{opacity:0;transform:scale(0.3)}48.81%{opacity:1;transform:scale(1)}49.11%,100%{opacity:0;transform:scale(1.3)}}
-    .ep10{animation:epk10 59.647647058823516s linear infinite}
-    @keyframes epk10{0%,48.77%{opacity:0;transform:translate(0,0)}48.81%{opacity:1}49.31%{transform:translate(var(--px),var(--py))}49.73%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}49.81%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef11{animation:efk11 59.647647058823516s linear infinite}
-    @keyframes efk11{0%,52.48%{opacity:0;transform:scale(0.3)}52.52%{opacity:1;transform:scale(1)}52.82%,100%{opacity:0;transform:scale(1.3)}}
-    .ep11{animation:epk11 59.647647058823516s linear infinite}
-    @keyframes epk11{0%,52.48%{opacity:0;transform:translate(0,0)}52.52%{opacity:1}53.02%{transform:translate(var(--px),var(--py))}53.44%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}53.52%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef12{animation:efk12 59.647647058823516s linear infinite}
-    @keyframes efk12{0%,56.56%{opacity:0;transform:scale(0.3)}56.59%{opacity:1;transform:scale(1)}56.89%,100%{opacity:0;transform:scale(1.3)}}
-    .ep12{animation:epk12 59.647647058823516s linear infinite}
-    @keyframes epk12{0%,56.56%{opacity:0;transform:translate(0,0)}56.59%{opacity:1}57.09%{transform:translate(var(--px),var(--py))}57.51%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}57.60%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef13{animation:efk13 59.647647058823516s linear infinite}
-    @keyframes efk13{0%,60.70%{opacity:0;transform:scale(0.3)}60.73%{opacity:1;transform:scale(1)}61.03%,100%{opacity:0;transform:scale(1.3)}}
-    .ep13{animation:epk13 59.647647058823516s linear infinite}
-    @keyframes epk13{0%,60.70%{opacity:0;transform:translate(0,0)}60.73%{opacity:1}61.24%{transform:translate(var(--px),var(--py))}61.65%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}61.74%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef14{animation:efk14 59.647647058823516s linear infinite}
-    @keyframes efk14{0%,64.91%{opacity:0;transform:scale(0.3)}64.95%{opacity:1;transform:scale(1)}65.25%,100%{opacity:0;transform:scale(1.3)}}
-    .ep14{animation:epk14 59.647647058823516s linear infinite}
-    @keyframes epk14{0%,64.91%{opacity:0;transform:translate(0,0)}64.95%{opacity:1}65.45%{transform:translate(var(--px),var(--py))}65.87%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}65.95%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef15{animation:efk15 59.647647058823516s linear infinite}
-    @keyframes efk15{0%,68.82%{opacity:0;transform:scale(0.3)}68.85%{opacity:1;transform:scale(1)}69.15%,100%{opacity:0;transform:scale(1.3)}}
-    .ep15{animation:epk15 59.647647058823516s linear infinite}
-    @keyframes epk15{0%,68.82%{opacity:0;transform:translate(0,0)}68.85%{opacity:1}69.35%{transform:translate(var(--px),var(--py))}69.77%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}69.86%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef16{animation:efk16 59.647647058823516s linear infinite}
-    @keyframes efk16{0%,72.79%{opacity:0;transform:scale(0.3)}72.83%{opacity:1;transform:scale(1)}73.13%,100%{opacity:0;transform:scale(1.3)}}
-    .ep16{animation:epk16 59.647647058823516s linear infinite}
-    @keyframes epk16{0%,72.79%{opacity:0;transform:translate(0,0)}72.83%{opacity:1}73.33%{transform:translate(var(--px),var(--py))}73.75%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}73.83%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef17{animation:efk17 59.647647058823516s linear infinite}
-    @keyframes efk17{0%,76.89%{opacity:0;transform:scale(0.3)}76.92%{opacity:1;transform:scale(1)}77.22%,100%{opacity:0;transform:scale(1.3)}}
-    .ep17{animation:epk17 59.647647058823516s linear infinite}
-    @keyframes epk17{0%,76.89%{opacity:0;transform:translate(0,0)}76.92%{opacity:1}77.43%{transform:translate(var(--px),var(--py))}77.85%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}77.93%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef18{animation:efk18 59.647647058823516s linear infinite}
-    @keyframes efk18{0%,82.83%{opacity:0;transform:scale(0.3)}82.87%{opacity:1;transform:scale(1)}83.17%,100%{opacity:0;transform:scale(1.3)}}
-    .ep18{animation:epk18 59.647647058823516s linear infinite}
-    @keyframes epk18{0%,82.83%{opacity:0;transform:translate(0,0)}82.87%{opacity:1}83.37%{transform:translate(var(--px),var(--py))}83.79%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}83.87%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef19{animation:efk19 59.647647058823516s linear infinite}
-    @keyframes efk19{0%,88.13%{opacity:0;transform:scale(0.3)}88.16%{opacity:1;transform:scale(1)}88.47%,100%{opacity:0;transform:scale(1.3)}}
-    .ep19{animation:epk19 59.647647058823516s linear infinite}
-    @keyframes epk19{0%,88.13%{opacity:0;transform:translate(0,0)}88.16%{opacity:1}88.67%{transform:translate(var(--px),var(--py))}89.09%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}89.17%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .ef20{animation:efk20 59.647647058823516s linear infinite}
-    @keyframes efk20{0%,93.43%{opacity:0;transform:scale(0.3)}93.46%{opacity:1;transform:scale(1)}93.76%,100%{opacity:0;transform:scale(1.3)}}
-    .ep20{animation:epk20 59.647647058823516s linear infinite}
-    @keyframes epk20{0%,93.43%{opacity:0;transform:translate(0,0)}93.46%{opacity:1}93.96%{transform:translate(var(--px),var(--py))}94.38%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}94.47%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
-    .chA{animation:chAk 59.647647058823516s linear infinite}
-    @keyframes chAk{0%,82.83%{opacity:1}82.87%,100%{opacity:0}}
-    .chB{animation:chBk 59.647647058823516s linear infinite}
-    @keyframes chBk{0%,88.13%{opacity:1}88.16%,100%{opacity:0}}
-    .chC{animation:chCk 59.647647058823516s linear infinite}
-    @keyframes chCk{0%,93.43%{opacity:1}93.46%,100%{opacity:0}}
+    .mo0{animation:mok0 56.897647058823516s linear infinite backwards}
+    @keyframes mok0{0%{transform:translateX(0);opacity:0}0.88%{transform:translateX(0);opacity:0}0.97%{opacity:1}4.60%{transform:translateX(360px)}6.27%{transform:translateX(360px)}7.68%{transform:translateX(470px)}10.22%{transform:translateX(470px)}11.63%{transform:translateX(480px)}14.18%{transform:translateX(480px)}15.59%{transform:translateX(490px)}18.13%{transform:translateX(490px)}19.54%{transform:translateX(500px)}22.09%{transform:translateX(500px)}23.49%{transform:translateX(510px)}26.04%{transform:translateX(510px)}27.45%{transform:translateX(520px)}30.00%{transform:translateX(520px)}31.40%{transform:translateX(540px)}33.07%{transform:translateX(540px)}34.48%{transform:translateX(550px)}37.03%{transform:translateX(550px)}38.43%{transform:translateX(580px)}41.86%{transform:translateX(580px)}43.27%{transform:translateX(590px)}48.45%{transform:translateX(590px)}49.86%{transform:translateX(600px)}51.53%{transform:translateX(600px)}52.93%{transform:translateX(620px)}55.48%{transform:translateX(620px)}56.89%{transform:translateX(630px)}58.56%{transform:translateX(630px)}59.96%{transform:translateX(640px)}62.51%{transform:translateX(640px)}63.92%{transform:translateX(650px)}68.22%{transform:translateX(650px)}69.63%{transform:translateX(660px)}72.18%{transform:translateX(660px)}73.58%{transform:translateX(670px)}76.13%{transform:translateX(670px)}77.54%{transform:translateX(792px)}94.02%{transform:translateX(792px)}99.9%{opacity:1;transform:translateX(792px)}100%{opacity:0;transform:translateX(792px)}}
+    .ml0{animation:mlk0 56.897647058823516s linear infinite}
+    @keyframes mlk0{0%{transform:translateX(0)}5.39%{transform:translateX(0)}5.71%{transform:translateX(6px)}5.92%{transform:translateX(0)}8.47%{transform:translateX(0)}8.78%{transform:translateX(6px)}8.99%{transform:translateX(0)}9.35%{transform:translateX(0)}9.66%{transform:translateX(6px)}9.87%{transform:translateX(0)}12.42%{transform:translateX(0)}12.74%{transform:translateX(6px)}12.95%{transform:translateX(0)}13.30%{transform:translateX(0)}13.62%{transform:translateX(6px)}13.83%{transform:translateX(0)}16.38%{transform:translateX(0)}16.69%{transform:translateX(6px)}16.90%{transform:translateX(0)}17.25%{transform:translateX(0)}17.57%{transform:translateX(6px)}17.78%{transform:translateX(0)}20.33%{transform:translateX(0)}20.65%{transform:translateX(6px)}20.86%{transform:translateX(0)}21.21%{transform:translateX(0)}21.53%{transform:translateX(6px)}21.74%{transform:translateX(0)}24.29%{transform:translateX(0)}24.60%{transform:translateX(6px)}24.81%{transform:translateX(0)}25.16%{transform:translateX(0)}25.48%{transform:translateX(6px)}25.69%{transform:translateX(0)}28.24%{transform:translateX(0)}28.56%{transform:translateX(6px)}28.77%{transform:translateX(0)}29.12%{transform:translateX(0)}29.43%{transform:translateX(6px)}29.65%{transform:translateX(0)}32.19%{transform:translateX(0)}32.51%{transform:translateX(6px)}32.72%{transform:translateX(0)}35.27%{transform:translateX(0)}35.59%{transform:translateX(6px)}35.80%{transform:translateX(0)}36.15%{transform:translateX(0)}36.46%{transform:translateX(6px)}36.68%{transform:translateX(0)}39.22%{transform:translateX(0)}39.54%{transform:translateX(6px)}39.75%{transform:translateX(0)}40.10%{transform:translateX(0)}40.42%{transform:translateX(6px)}40.63%{transform:translateX(0)}40.98%{transform:translateX(0)}41.30%{transform:translateX(6px)}41.51%{transform:translateX(0)}44.06%{transform:translateX(0)}44.37%{transform:translateX(6px)}44.58%{transform:translateX(0)}44.94%{transform:translateX(0)}45.25%{transform:translateX(6px)}45.46%{transform:translateX(0)}45.81%{transform:translateX(0)}46.13%{transform:translateX(6px)}46.34%{transform:translateX(0)}46.69%{transform:translateX(0)}47.01%{transform:translateX(6px)}47.22%{transform:translateX(0)}47.57%{transform:translateX(0)}47.89%{transform:translateX(6px)}48.10%{transform:translateX(0)}50.65%{transform:translateX(0)}50.96%{transform:translateX(6px)}51.18%{transform:translateX(0)}53.72%{transform:translateX(0)}54.04%{transform:translateX(6px)}54.25%{transform:translateX(0)}54.60%{transform:translateX(0)}54.92%{transform:translateX(6px)}55.13%{transform:translateX(0)}57.68%{transform:translateX(0)}57.99%{transform:translateX(6px)}58.21%{transform:translateX(0)}60.75%{transform:translateX(0)}61.07%{transform:translateX(6px)}61.28%{transform:translateX(0)}61.63%{transform:translateX(0)}61.95%{transform:translateX(6px)}62.16%{transform:translateX(0)}64.71%{transform:translateX(0)}65.02%{transform:translateX(6px)}65.24%{transform:translateX(0)}65.59%{transform:translateX(0)}65.90%{transform:translateX(6px)}66.11%{transform:translateX(0)}66.47%{transform:translateX(0)}66.78%{transform:translateX(6px)}66.99%{transform:translateX(0)}67.34%{transform:translateX(0)}67.66%{transform:translateX(6px)}67.87%{transform:translateX(0)}70.42%{transform:translateX(0)}70.74%{transform:translateX(6px)}70.95%{transform:translateX(0)}71.30%{transform:translateX(0)}71.62%{transform:translateX(6px)}71.83%{transform:translateX(0)}74.38%{transform:translateX(0)}74.69%{transform:translateX(6px)}74.90%{transform:translateX(0)}75.25%{transform:translateX(0)}75.57%{transform:translateX(6px)}75.78%{transform:translateX(0)}80.81%{transform:translateX(0)}81.12%{transform:translateX(6px)}81.33%{transform:translateX(0)}86.36%{transform:translateX(0)}86.68%{transform:translateX(6px)}86.89%{transform:translateX(0)}91.92%{transform:translateX(0)}92.23%{transform:translateX(6px)}92.44%{transform:translateX(0)}100%{transform:translateX(0)}}
+    .fall{animation:fallk 56.897647058823516s linear infinite}
+    @keyframes fallk{0%{transform:translateY(var(--fd));animation-timing-function:cubic-bezier(.45,0,1,1)}1.58%{transform:translateY(0);animation-timing-function:ease-out}1.93%{transform:translateY(-3px);animation-timing-function:ease-in}2.28%,100%{transform:translateY(0)}}
+    .bv0{animation:bvk0 56.897647058823516s linear infinite}
+    @keyframes bvk0{0%{transform:translate(0,0);opacity:1}5.36%{transform:translate(0,0px)}5.39%{transform:translate(2px,0px)}5.66%{transform:translate(-2px,0px)}5.88%{opacity:1}5.92%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv1{animation:bvk1 56.897647058823516s linear infinite}
+    @keyframes bvk1{0%{transform:translate(0,0);opacity:1}9.31%{transform:translate(0,0px)}9.35%{transform:translate(2px,0px)}9.61%{transform:translate(-2px,0px)}9.84%{opacity:1}9.87%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv2{animation:bvk2 56.897647058823516s linear infinite}
+    @keyframes bvk2{0%{transform:translate(0,0);opacity:1}8.43%{transform:translate(0,0px)}8.47%{transform:translate(2px,0px)}8.73%{transform:translate(-2px,0px)}8.96%{opacity:1}8.99%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv3{animation:bvk3 56.897647058823516s linear infinite}
+    @keyframes bvk3{0%{transform:translate(0,0);opacity:1}13.27%{transform:translate(0,0px)}13.30%{transform:translate(2px,0px)}13.56%{transform:translate(-2px,0px)}13.79%{opacity:1}13.83%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv4{animation:bvk4 56.897647058823516s linear infinite}
+    @keyframes bvk4{0%{transform:translate(0,0);opacity:1}12.39%{transform:translate(0,0px)}12.42%{transform:translate(2px,0px)}12.69%{transform:translate(-2px,0px)}12.91%{opacity:1}12.95%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv5{animation:bvk5 56.897647058823516s linear infinite}
+    @keyframes bvk5{0%{transform:translate(0,0);opacity:1}17.22%{transform:translate(0,0px)}17.25%{transform:translate(2px,0px)}17.52%{transform:translate(-2px,0px)}17.75%{opacity:1}17.78%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv6{animation:bvk6 56.897647058823516s linear infinite}
+    @keyframes bvk6{0%{transform:translate(0,0);opacity:1}16.34%{transform:translate(0,0px)}16.38%{transform:translate(2px,0px)}16.64%{transform:translate(-2px,0px)}16.87%{opacity:1}16.90%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv7{animation:bvk7 56.897647058823516s linear infinite}
+    @keyframes bvk7{0%{transform:translate(0,0);opacity:1}21.17%{transform:translate(0,0px)}21.21%{transform:translate(2px,0px)}21.47%{transform:translate(-2px,0px)}21.70%{opacity:1}21.74%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv8{animation:bvk8 56.897647058823516s linear infinite}
+    @keyframes bvk8{0%{transform:translate(0,0);opacity:1}20.30%{transform:translate(0,0px)}20.33%{transform:translate(2px,0px)}20.59%{transform:translate(-2px,0px)}20.82%{opacity:1}20.86%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv9{animation:bvk9 56.897647058823516s linear infinite}
+    @keyframes bvk9{0%{transform:translate(0,0);opacity:1}25.13%{transform:translate(0,0px)}25.16%{transform:translate(2px,0px)}25.43%{transform:translate(-2px,0px)}25.66%{opacity:1}25.69%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv10{animation:bvk10 56.897647058823516s linear infinite}
+    @keyframes bvk10{0%{transform:translate(0,0);opacity:1}24.25%{transform:translate(0,0px)}24.29%{transform:translate(2px,0px)}24.55%{transform:translate(-2px,0px)}24.78%{opacity:1}24.81%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv11{animation:bvk11 56.897647058823516s linear infinite}
+    @keyframes bvk11{0%{transform:translate(0,0);opacity:1}29.08%{transform:translate(0,0px)}29.12%{transform:translate(2px,0px)}29.38%{transform:translate(-2px,0px)}29.61%{opacity:1}29.65%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv12{animation:bvk12 56.897647058823516s linear infinite}
+    @keyframes bvk12{0%{transform:translate(0,0);opacity:1}28.20%{transform:translate(0,0px)}28.24%{transform:translate(2px,0px)}28.50%{transform:translate(-2px,0px)}28.73%{opacity:1}28.77%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv13{animation:bvk13 56.897647058823516s linear infinite}
+    @keyframes bvk13{0%{transform:translate(0,0);opacity:1}32.16%{transform:translate(0,0px)}32.19%{transform:translate(2px,0px)}32.46%{transform:translate(-2px,0px)}32.69%{opacity:1}32.72%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv14{animation:bvk14 56.897647058823516s linear infinite}
+    @keyframes bvk14{0%{transform:translate(0,0);opacity:1}21.08%{opacity:1}21.11%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv15{animation:bvk15 56.897647058823516s linear infinite}
+    @keyframes bvk15{0%{transform:translate(0,0);opacity:1}21.08%{opacity:1}21.11%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv16{animation:bvk16 56.897647058823516s linear infinite}
+    @keyframes bvk16{0%{transform:translate(0,0);opacity:1}36.11%{transform:translate(0,0px)}36.15%{transform:translate(2px,0px)}36.41%{transform:translate(-2px,0px)}36.64%{opacity:1}36.68%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv17{animation:bvk17 56.897647058823516s linear infinite}
+    @keyframes bvk17{0%{transform:translate(0,0);opacity:1}35.23%{transform:translate(0,0px)}35.27%{transform:translate(2px,0px)}35.53%{transform:translate(-2px,0px)}35.76%{opacity:1}35.80%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv18{animation:bvk18 56.897647058823516s linear infinite}
+    @keyframes bvk18{0%{transform:translate(0,0);opacity:1}12.71%{opacity:1}12.75%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv19{animation:bvk19 56.897647058823516s linear infinite}
+    @keyframes bvk19{0%{transform:translate(0,0);opacity:1}12.71%{opacity:1}12.75%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv20{animation:bvk20 56.897647058823516s linear infinite}
+    @keyframes bvk20{0%{transform:translate(0,0);opacity:1}12.71%{opacity:1}12.75%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv21{animation:bvk21 56.897647058823516s linear infinite}
+    @keyframes bvk21{0%{transform:translate(0,0);opacity:1}8.50%{opacity:1}8.53%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv22{animation:bvk22 56.897647058823516s linear infinite}
+    @keyframes bvk22{0%{transform:translate(0,0);opacity:1}8.50%{opacity:1}8.53%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv23{animation:bvk23 56.897647058823516s linear infinite}
+    @keyframes bvk23{0%{transform:translate(0,0);opacity:1}12.71%{opacity:1}12.75%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv24{animation:bvk24 56.897647058823516s linear infinite}
+    @keyframes bvk24{0%{transform:translate(0,0);opacity:1}13.01%{transform:translate(0,0px)}13.45%{transform:translate(0,9px)}40.95%{transform:translate(0,9px)}40.98%{transform:translate(2px,9px)}41.25%{transform:translate(-2px,9px)}41.47%{opacity:1}41.51%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv25{animation:bvk25 56.897647058823516s linear infinite}
+    @keyframes bvk25{0%{transform:translate(0,0);opacity:1}13.01%{transform:translate(0,0px)}13.45%{transform:translate(0,9px)}40.07%{transform:translate(0,9px)}40.10%{transform:translate(2px,9px)}40.37%{transform:translate(-2px,9px)}40.60%{opacity:1}40.63%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv26{animation:bvk26 56.897647058823516s linear infinite}
+    @keyframes bvk26{0%{transform:translate(0,0);opacity:1}8.50%{opacity:1}8.53%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv27{animation:bvk27 56.897647058823516s linear infinite}
+    @keyframes bvk27{0%{transform:translate(0,0);opacity:1}8.80%{transform:translate(0,0px)}9.23%{transform:translate(0,9px)}13.01%{transform:translate(0,9px)}13.45%{transform:translate(0,18px)}39.19%{transform:translate(0,18px)}39.22%{transform:translate(2px,18px)}39.49%{transform:translate(-2px,18px)}39.72%{opacity:1}39.75%,100%{opacity:0;transform:translate(0,18px)}}
+    .bv28{animation:bvk28 56.897647058823516s linear infinite}
+    @keyframes bvk28{0%{transform:translate(0,0);opacity:1}47.54%{transform:translate(0,0px)}47.57%{transform:translate(2px,0px)}47.84%{transform:translate(-2px,0px)}48.06%{opacity:1}48.10%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv29{animation:bvk29 56.897647058823516s linear infinite}
+    @keyframes bvk29{0%{transform:translate(0,0);opacity:1}46.66%{transform:translate(0,0px)}46.69%{transform:translate(2px,0px)}46.96%{transform:translate(-2px,0px)}47.19%{opacity:1}47.22%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv30{animation:bvk30 56.897647058823516s linear infinite}
+    @keyframes bvk30{0%{transform:translate(0,0);opacity:1}45.78%{transform:translate(0,0px)}45.81%{transform:translate(2px,0px)}46.08%{transform:translate(-2px,0px)}46.31%{opacity:1}46.34%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv31{animation:bvk31 56.897647058823516s linear infinite}
+    @keyframes bvk31{0%{transform:translate(0,0);opacity:1}44.90%{transform:translate(0,0px)}44.94%{transform:translate(2px,0px)}45.20%{transform:translate(-2px,0px)}45.43%{opacity:1}45.46%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv32{animation:bvk32 56.897647058823516s linear infinite}
+    @keyframes bvk32{0%{transform:translate(0,0);opacity:1}44.02%{transform:translate(0,0px)}44.06%{transform:translate(2px,0px)}44.32%{transform:translate(-2px,0px)}44.55%{opacity:1}44.58%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv33{animation:bvk33 56.897647058823516s linear infinite}
+    @keyframes bvk33{0%{transform:translate(0,0);opacity:1}50.61%{transform:translate(0,0px)}50.65%{transform:translate(2px,0px)}50.91%{transform:translate(-2px,0px)}51.14%{opacity:1}51.18%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv34{animation:bvk34 56.897647058823516s linear infinite}
+    @keyframes bvk34{0%{transform:translate(0,0);opacity:1}54.57%{transform:translate(0,0px)}54.60%{transform:translate(2px,0px)}54.87%{transform:translate(-2px,0px)}55.09%{opacity:1}55.13%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv35{animation:bvk35 56.897647058823516s linear infinite}
+    @keyframes bvk35{0%{transform:translate(0,0);opacity:1}53.69%{transform:translate(0,0px)}53.72%{transform:translate(2px,0px)}53.99%{transform:translate(-2px,0px)}54.22%{opacity:1}54.25%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv36{animation:bvk36 56.897647058823516s linear infinite}
+    @keyframes bvk36{0%{transform:translate(0,0);opacity:1}57.64%{transform:translate(0,0px)}57.68%{transform:translate(2px,0px)}57.94%{transform:translate(-2px,0px)}58.17%{opacity:1}58.21%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv37{animation:bvk37 56.897647058823516s linear infinite}
+    @keyframes bvk37{0%{transform:translate(0,0);opacity:1}50.83%{opacity:1}50.86%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv38{animation:bvk38 56.897647058823516s linear infinite}
+    @keyframes bvk38{0%{transform:translate(0,0);opacity:1}50.83%{opacity:1}50.86%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv39{animation:bvk39 56.897647058823516s linear infinite}
+    @keyframes bvk39{0%{transform:translate(0,0);opacity:1}59.29%{opacity:1}59.32%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv40{animation:bvk40 56.897647058823516s linear infinite}
+    @keyframes bvk40{0%{transform:translate(0,0);opacity:1}59.29%{opacity:1}59.32%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv41{animation:bvk41 56.897647058823516s linear infinite}
+    @keyframes bvk41{0%{transform:translate(0,0);opacity:1}50.83%{opacity:1}50.86%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv42{animation:bvk42 56.897647058823516s linear infinite}
+    @keyframes bvk42{0%{transform:translate(0,0);opacity:1}51.13%{transform:translate(0,0px)}51.57%{transform:translate(0,9px)}59.29%{opacity:1}59.32%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv43{animation:bvk43 56.897647058823516s linear infinite}
+    @keyframes bvk43{0%{transform:translate(0,0);opacity:1}51.13%{transform:translate(0,0px)}51.57%{transform:translate(0,9px)}59.59%{transform:translate(0,9px)}60.03%{transform:translate(0,36px)}61.60%{transform:translate(0,36px)}61.63%{transform:translate(2px,36px)}61.90%{transform:translate(-2px,36px)}62.12%{opacity:1}62.16%,100%{opacity:0;transform:translate(0,36px)}}
+    .bv44{animation:bvk44 56.897647058823516s linear infinite}
+    @keyframes bvk44{0%{transform:translate(0,0);opacity:1}51.13%{transform:translate(0,0px)}51.57%{transform:translate(0,9px)}59.59%{transform:translate(0,9px)}60.03%{transform:translate(0,36px)}60.72%{transform:translate(0,36px)}60.75%{transform:translate(2px,36px)}61.02%{transform:translate(-2px,36px)}61.25%{opacity:1}61.28%,100%{opacity:0;transform:translate(0,36px)}}
+    .bv45{animation:bvk45 56.897647058823516s linear infinite}
+    @keyframes bvk45{0%{transform:translate(0,0);opacity:1}67.31%{transform:translate(0,0px)}67.34%{transform:translate(2px,0px)}67.61%{transform:translate(-2px,0px)}67.84%{opacity:1}67.87%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv46{animation:bvk46 56.897647058823516s linear infinite}
+    @keyframes bvk46{0%{transform:translate(0,0);opacity:1}59.29%{opacity:1}59.32%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv47{animation:bvk47 56.897647058823516s linear infinite}
+    @keyframes bvk47{0%{transform:translate(0,0);opacity:1}59.59%{transform:translate(0,0px)}60.03%{transform:translate(0,9px)}66.43%{transform:translate(0,9px)}66.47%{transform:translate(2px,9px)}66.73%{transform:translate(-2px,9px)}66.96%{opacity:1}66.99%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv48{animation:bvk48 56.897647058823516s linear infinite}
+    @keyframes bvk48{0%{transform:translate(0,0);opacity:1}59.59%{transform:translate(0,0px)}60.03%{transform:translate(0,9px)}65.55%{transform:translate(0,9px)}65.59%{transform:translate(2px,9px)}65.85%{transform:translate(-2px,9px)}66.08%{opacity:1}66.11%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv49{animation:bvk49 56.897647058823516s linear infinite}
+    @keyframes bvk49{0%{transform:translate(0,0);opacity:1}59.59%{transform:translate(0,0px)}60.03%{transform:translate(0,9px)}64.67%{transform:translate(0,9px)}64.71%{transform:translate(2px,9px)}64.97%{transform:translate(-2px,9px)}65.20%{opacity:1}65.24%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv50{animation:bvk50 56.897647058823516s linear infinite}
+    @keyframes bvk50{0%{transform:translate(0,0);opacity:1}71.26%{transform:translate(0,0px)}71.30%{transform:translate(2px,0px)}71.56%{transform:translate(-2px,0px)}71.79%{opacity:1}71.83%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv51{animation:bvk51 56.897647058823516s linear infinite}
+    @keyframes bvk51{0%{transform:translate(0,0);opacity:1}70.39%{transform:translate(0,0px)}70.42%{transform:translate(2px,0px)}70.68%{transform:translate(-2px,0px)}70.91%{opacity:1}70.95%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv52{animation:bvk52 56.897647058823516s linear infinite}
+    @keyframes bvk52{0%{transform:translate(0,0);opacity:1}67.83%{opacity:1}67.86%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv53{animation:bvk53 56.897647058823516s linear infinite}
+    @keyframes bvk53{0%{transform:translate(0,0);opacity:1}68.12%{transform:translate(0,0px)}68.56%{transform:translate(0,9px)}75.22%{transform:translate(0,9px)}75.25%{transform:translate(2px,9px)}75.52%{transform:translate(-2px,9px)}75.75%{opacity:1}75.78%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv54{animation:bvk54 56.897647058823516s linear infinite}
+    @keyframes bvk54{0%{transform:translate(0,0);opacity:1}42.52%{opacity:1}42.55%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv55{animation:bvk55 56.897647058823516s linear infinite}
+    @keyframes bvk55{0%{transform:translate(0,0);opacity:1}42.82%{transform:translate(0,0px)}43.26%{transform:translate(0,9px)}68.12%{transform:translate(0,9px)}68.56%{transform:translate(0,18px)}74.34%{transform:translate(0,18px)}74.38%{transform:translate(2px,18px)}74.64%{transform:translate(-2px,18px)}74.87%{opacity:1}74.90%,100%{opacity:0;transform:translate(0,18px)}}
+    .bv56{animation:bvk56 56.897647058823516s linear infinite}
+    @keyframes bvk56{0%{transform:translate(0,0);opacity:1}42.82%{transform:translate(0,0px)}43.26%{transform:translate(0,9px)}46.71%{opacity:1}46.75%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv57{animation:bvk57 56.897647058823516s linear infinite}
+    @keyframes bvk57{0%{transform:translate(0,0);opacity:1}42.82%{transform:translate(0,0px)}43.26%{transform:translate(0,9px)}46.71%{opacity:1}46.75%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv58{animation:bvk58 56.897647058823516s linear infinite}
+    @keyframes bvk58{0%{transform:translate(0,0);opacity:1}67.83%{opacity:1}67.86%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv59{animation:bvk59 56.897647058823516s linear infinite}
+    @keyframes bvk59{0%{transform:translate(0,0);opacity:1}42.52%{opacity:1}42.55%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv60{animation:bvk60 56.897647058823516s linear infinite}
+    @keyframes bvk60{0%{transform:translate(0,0);opacity:1}34.11%{opacity:1}34.14%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv61{animation:bvk61 56.897647058823516s linear infinite}
+    @keyframes bvk61{0%{transform:translate(0,0);opacity:1}34.41%{transform:translate(0,0px)}34.84%{transform:translate(0,9px)}42.52%{opacity:1}42.55%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv62{animation:bvk62 56.897647058823516s linear infinite}
+    @keyframes bvk62{0%{transform:translate(0,0);opacity:1}17.26%{opacity:1}17.29%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv63{animation:bvk63 56.897647058823516s linear infinite}
+    @keyframes bvk63{0%{transform:translate(0,0);opacity:1}17.56%{transform:translate(0,0px)}18.00%{transform:translate(0,9px)}55.22%{opacity:1}55.26%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv64{animation:bvk64 56.897647058823516s linear infinite}
+    @keyframes bvk64{0%{transform:translate(0,0);opacity:1}17.56%{transform:translate(0,0px)}18.00%{transform:translate(0,9px)}34.11%{opacity:1}34.14%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv65{animation:bvk65 56.897647058823516s linear infinite}
+    @keyframes bvk65{0%{transform:translate(0,0);opacity:1}17.56%{transform:translate(0,0px)}18.00%{transform:translate(0,9px)}34.11%{opacity:1}34.14%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv66{animation:bvk66 56.897647058823516s linear infinite}
+    @keyframes bvk66{0%{transform:translate(0,0);opacity:1}17.56%{transform:translate(0,0px)}18.00%{transform:translate(0,9px)}34.11%{opacity:1}34.14%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv67{animation:bvk67 56.897647058823516s linear infinite}
+    @keyframes bvk67{0%{transform:translate(0,0);opacity:1}17.26%{opacity:1}17.29%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv68{animation:bvk68 56.897647058823516s linear infinite}
+    @keyframes bvk68{0%{transform:translate(0,0);opacity:1}17.26%{opacity:1}17.29%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv69{animation:bvk69 56.897647058823516s linear infinite}
+    @keyframes bvk69{0%{transform:translate(0,0);opacity:1}17.56%{transform:translate(0,0px)}18.00%{transform:translate(0,18px)}55.22%{opacity:1}55.26%,100%{opacity:0;transform:translate(0,18px)}}
+    .bv70{animation:bvk70 56.897647058823516s linear infinite}
+    @keyframes bvk70{0%{transform:translate(0,0);opacity:1}17.56%{transform:translate(0,0px)}18.00%{transform:translate(0,18px)}25.72%{opacity:1}25.76%,100%{opacity:0;transform:translate(0,18px)}}
+    .bv71{animation:bvk71 56.897647058823516s linear infinite}
+    @keyframes bvk71{0%{transform:translate(0,0);opacity:1}17.26%{opacity:1}17.29%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv72{animation:bvk72 56.897647058823516s linear infinite}
+    @keyframes bvk72{0%{transform:translate(0,0);opacity:1}17.56%{transform:translate(0,0px)}18.00%{transform:translate(0,9px)}25.72%{opacity:1}25.76%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv73{animation:bvk73 56.897647058823516s linear infinite}
+    @keyframes bvk73{0%{transform:translate(0,0);opacity:1}17.56%{transform:translate(0,0px)}18.00%{transform:translate(0,9px)}25.72%{opacity:1}25.76%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv74{animation:bvk74 56.897647058823516s linear infinite}
+    @keyframes bvk74{0%{transform:translate(0,0);opacity:1}76.36%{opacity:1}76.40%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv75{animation:bvk75 56.897647058823516s linear infinite}
+    @keyframes bvk75{0%{transform:translate(0,0);opacity:1}25.72%{opacity:1}25.76%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv76{animation:bvk76 56.897647058823516s linear infinite}
+    @keyframes bvk76{0%{transform:translate(0,0);opacity:1}26.02%{transform:translate(0,0px)}26.46%{transform:translate(0,9px)}38.42%{opacity:1}38.46%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv77{animation:bvk77 56.897647058823516s linear infinite}
+    @keyframes bvk77{0%{transform:translate(0,0);opacity:1}38.42%{opacity:1}38.46%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv78{animation:bvk78 56.897647058823516s linear infinite}
+    @keyframes bvk78{0%{transform:translate(0,0);opacity:1}38.42%{opacity:1}38.46%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv79{animation:bvk79 56.897647058823516s linear infinite}
+    @keyframes bvk79{0%{transform:translate(0,0);opacity:1}38.42%{opacity:1}38.46%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv80{animation:bvk80 56.897647058823516s linear infinite}
+    @keyframes bvk80{0%{transform:translate(0,0);opacity:1}38.72%{transform:translate(0,0px)}39.16%{transform:translate(0,27px)}63.76%{opacity:1}63.79%,100%{opacity:0;transform:translate(0,27px)}}
+    .bv81{animation:bvk81 56.897647058823516s linear infinite}
+    @keyframes bvk81{0%{transform:translate(0,0);opacity:1}38.72%{transform:translate(0,0px)}39.16%{transform:translate(0,27px)}64.06%{transform:translate(0,27px)}64.50%{transform:translate(0,36px)}76.36%{opacity:1}76.40%,100%{opacity:0;transform:translate(0,36px)}}
+    .bv82{animation:bvk82 56.897647058823516s linear infinite}
+    @keyframes bvk82{0%{transform:translate(0,0);opacity:1}63.76%{opacity:1}63.79%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv83{animation:bvk83 56.897647058823516s linear infinite}
+    @keyframes bvk83{0%{transform:translate(0,0);opacity:1}63.76%{opacity:1}63.79%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv84{animation:bvk84 56.897647058823516s linear infinite}
+    @keyframes bvk84{0%{transform:translate(0,0);opacity:1}30.09%{opacity:1}30.12%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv85{animation:bvk85 56.897647058823516s linear infinite}
+    @keyframes bvk85{0%{transform:translate(0,0);opacity:1}30.39%{transform:translate(0,0px)}30.83%{transform:translate(0,9px)}72.25%{opacity:1}72.28%,100%{opacity:0;transform:translate(0,9px)}}
+    .bv86{animation:bvk86 56.897647058823516s linear infinite}
+    @keyframes bvk86{0%{transform:translate(0,0);opacity:1}30.09%{opacity:1}30.12%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv87{animation:bvk87 56.897647058823516s linear infinite}
+    @keyframes bvk87{0%{transform:translate(0,0);opacity:1}30.09%{opacity:1}30.12%,100%{opacity:0;transform:translate(0,0px)}}
+    .bv88{animation:bvk88 56.897647058823516s linear infinite}
+    @keyframes bvk88{0%{transform:translate(0,0);opacity:1}30.39%{transform:translate(0,0px)}30.83%{transform:translate(0,18px)}72.25%{opacity:1}72.28%,100%{opacity:0;transform:translate(0,18px)}}
+    .fk0{animation:fkk0 56.897647058823516s linear infinite}
+    @keyframes fkk0{0%,5.88%{opacity:0;transform:translate(0,0)}5.92%{opacity:1}6.45%{transform:translate(var(--fx),var(--fy2))}7.15%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk1{animation:fkk1 56.897647058823516s linear infinite}
+    @keyframes fkk1{0%,8.96%{opacity:0;transform:translate(0,0)}8.99%{opacity:1}9.52%{transform:translate(var(--fx),var(--fy2))}10.22%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk2{animation:fkk2 56.897647058823516s linear infinite}
+    @keyframes fkk2{0%,9.84%{opacity:0;transform:translate(0,0)}9.87%{opacity:1}10.40%{transform:translate(var(--fx),var(--fy2))}11.10%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk3{animation:fkk3 56.897647058823516s linear infinite}
+    @keyframes fkk3{0%,12.91%{opacity:0;transform:translate(0,0)}12.95%{opacity:1}13.48%{transform:translate(var(--fx),var(--fy2))}14.18%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk4{animation:fkk4 56.897647058823516s linear infinite}
+    @keyframes fkk4{0%,13.79%{opacity:0;transform:translate(0,0)}13.83%{opacity:1}14.35%{transform:translate(var(--fx),var(--fy2))}15.06%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk5{animation:fkk5 56.897647058823516s linear infinite}
+    @keyframes fkk5{0%,16.87%{opacity:0;transform:translate(0,0)}16.90%{opacity:1}17.43%{transform:translate(var(--fx),var(--fy2))}18.13%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk6{animation:fkk6 56.897647058823516s linear infinite}
+    @keyframes fkk6{0%,17.75%{opacity:0;transform:translate(0,0)}17.78%{opacity:1}18.31%{transform:translate(var(--fx),var(--fy2))}19.01%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk7{animation:fkk7 56.897647058823516s linear infinite}
+    @keyframes fkk7{0%,20.82%{opacity:0;transform:translate(0,0)}20.86%{opacity:1}21.39%{transform:translate(var(--fx),var(--fy2))}22.09%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk8{animation:fkk8 56.897647058823516s linear infinite}
+    @keyframes fkk8{0%,21.70%{opacity:0;transform:translate(0,0)}21.74%{opacity:1}22.26%{transform:translate(var(--fx),var(--fy2))}22.97%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk9{animation:fkk9 56.897647058823516s linear infinite}
+    @keyframes fkk9{0%,24.78%{opacity:0;transform:translate(0,0)}24.81%{opacity:1}25.34%{transform:translate(var(--fx),var(--fy2))}26.04%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk10{animation:fkk10 56.897647058823516s linear infinite}
+    @keyframes fkk10{0%,25.66%{opacity:0;transform:translate(0,0)}25.69%{opacity:1}26.22%{transform:translate(var(--fx),var(--fy2))}26.92%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk11{animation:fkk11 56.897647058823516s linear infinite}
+    @keyframes fkk11{0%,28.73%{opacity:0;transform:translate(0,0)}28.77%{opacity:1}29.29%{transform:translate(var(--fx),var(--fy2))}30.00%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk12{animation:fkk12 56.897647058823516s linear infinite}
+    @keyframes fkk12{0%,29.61%{opacity:0;transform:translate(0,0)}29.65%{opacity:1}30.17%{transform:translate(var(--fx),var(--fy2))}30.88%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk13{animation:fkk13 56.897647058823516s linear infinite}
+    @keyframes fkk13{0%,32.69%{opacity:0;transform:translate(0,0)}32.72%{opacity:1}33.25%{transform:translate(var(--fx),var(--fy2))}33.95%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk14{animation:fkk14 56.897647058823516s linear infinite}
+    @keyframes fkk14{0%,35.76%{opacity:0;transform:translate(0,0)}35.80%{opacity:1}36.32%{transform:translate(var(--fx),var(--fy2))}37.03%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk15{animation:fkk15 56.897647058823516s linear infinite}
+    @keyframes fkk15{0%,36.64%{opacity:0;transform:translate(0,0)}36.68%{opacity:1}37.20%{transform:translate(var(--fx),var(--fy2))}37.91%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk16{animation:fkk16 56.897647058823516s linear infinite}
+    @keyframes fkk16{0%,39.72%{opacity:0;transform:translate(0,0)}39.75%{opacity:1}40.28%{transform:translate(var(--fx),var(--fy2))}40.98%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk17{animation:fkk17 56.897647058823516s linear infinite}
+    @keyframes fkk17{0%,40.60%{opacity:0;transform:translate(0,0)}40.63%{opacity:1}41.16%{transform:translate(var(--fx),var(--fy2))}41.86%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk18{animation:fkk18 56.897647058823516s linear infinite}
+    @keyframes fkk18{0%,41.47%{opacity:0;transform:translate(0,0)}41.51%{opacity:1}42.04%{transform:translate(var(--fx),var(--fy2))}42.74%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk19{animation:fkk19 56.897647058823516s linear infinite}
+    @keyframes fkk19{0%,44.55%{opacity:0;transform:translate(0,0)}44.58%{opacity:1}45.11%{transform:translate(var(--fx),var(--fy2))}45.81%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk20{animation:fkk20 56.897647058823516s linear infinite}
+    @keyframes fkk20{0%,45.43%{opacity:0;transform:translate(0,0)}45.46%{opacity:1}45.99%{transform:translate(var(--fx),var(--fy2))}46.69%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk21{animation:fkk21 56.897647058823516s linear infinite}
+    @keyframes fkk21{0%,46.31%{opacity:0;transform:translate(0,0)}46.34%{opacity:1}46.87%{transform:translate(var(--fx),var(--fy2))}47.57%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk22{animation:fkk22 56.897647058823516s linear infinite}
+    @keyframes fkk22{0%,47.19%{opacity:0;transform:translate(0,0)}47.22%{opacity:1}47.75%{transform:translate(var(--fx),var(--fy2))}48.45%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk23{animation:fkk23 56.897647058823516s linear infinite}
+    @keyframes fkk23{0%,48.06%{opacity:0;transform:translate(0,0)}48.10%{opacity:1}48.63%{transform:translate(var(--fx),var(--fy2))}49.33%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk24{animation:fkk24 56.897647058823516s linear infinite}
+    @keyframes fkk24{0%,51.14%{opacity:0;transform:translate(0,0)}51.18%{opacity:1}51.70%{transform:translate(var(--fx),var(--fy2))}52.41%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk25{animation:fkk25 56.897647058823516s linear infinite}
+    @keyframes fkk25{0%,54.22%{opacity:0;transform:translate(0,0)}54.25%{opacity:1}54.78%{transform:translate(var(--fx),var(--fy2))}55.48%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk26{animation:fkk26 56.897647058823516s linear infinite}
+    @keyframes fkk26{0%,55.09%{opacity:0;transform:translate(0,0)}55.13%{opacity:1}55.66%{transform:translate(var(--fx),var(--fy2))}56.36%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk27{animation:fkk27 56.897647058823516s linear infinite}
+    @keyframes fkk27{0%,58.17%{opacity:0;transform:translate(0,0)}58.21%{opacity:1}58.73%{transform:translate(var(--fx),var(--fy2))}59.44%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk28{animation:fkk28 56.897647058823516s linear infinite}
+    @keyframes fkk28{0%,61.25%{opacity:0;transform:translate(0,0)}61.28%{opacity:1}61.81%{transform:translate(var(--fx),var(--fy2))}62.51%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk29{animation:fkk29 56.897647058823516s linear infinite}
+    @keyframes fkk29{0%,62.12%{opacity:0;transform:translate(0,0)}62.16%{opacity:1}62.69%{transform:translate(var(--fx),var(--fy2))}63.39%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk30{animation:fkk30 56.897647058823516s linear infinite}
+    @keyframes fkk30{0%,65.20%{opacity:0;transform:translate(0,0)}65.24%{opacity:1}65.76%{transform:translate(var(--fx),var(--fy2))}66.47%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk31{animation:fkk31 56.897647058823516s linear infinite}
+    @keyframes fkk31{0%,66.08%{opacity:0;transform:translate(0,0)}66.11%{opacity:1}66.64%{transform:translate(var(--fx),var(--fy2))}67.34%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk32{animation:fkk32 56.897647058823516s linear infinite}
+    @keyframes fkk32{0%,66.96%{opacity:0;transform:translate(0,0)}66.99%{opacity:1}67.52%{transform:translate(var(--fx),var(--fy2))}68.22%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk33{animation:fkk33 56.897647058823516s linear infinite}
+    @keyframes fkk33{0%,67.84%{opacity:0;transform:translate(0,0)}67.87%{opacity:1}68.40%{transform:translate(var(--fx),var(--fy2))}69.10%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk34{animation:fkk34 56.897647058823516s linear infinite}
+    @keyframes fkk34{0%,70.91%{opacity:0;transform:translate(0,0)}70.95%{opacity:1}71.48%{transform:translate(var(--fx),var(--fy2))}72.18%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk35{animation:fkk35 56.897647058823516s linear infinite}
+    @keyframes fkk35{0%,71.79%{opacity:0;transform:translate(0,0)}71.83%{opacity:1}72.35%{transform:translate(var(--fx),var(--fy2))}73.06%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk36{animation:fkk36 56.897647058823516s linear infinite}
+    @keyframes fkk36{0%,74.87%{opacity:0;transform:translate(0,0)}74.90%{opacity:1}75.43%{transform:translate(var(--fx),var(--fy2))}76.13%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .fk37{animation:fkk37 56.897647058823516s linear infinite}
+    @keyframes fkk37{0%,75.75%{opacity:0;transform:translate(0,0)}75.78%{opacity:1}76.31%{transform:translate(var(--fx),var(--fy2))}77.01%,100%{opacity:0;transform:translate(calc(var(--fx)*1.7),10px)}}
+    .msx0{animation:msxk0 56.897647058823516s linear infinite}
+    @keyframes msxk0{0%,5.24%{transform:translateX(0);opacity:0}5.27%{opacity:1}8.53%{transform:translateX(528px);opacity:1}8.58%,100%{transform:translateX(528px);opacity:0}}
+    .msy0{animation:msyk0 56.897647058823516s linear infinite}
+    @keyframes msyk0{0%,5.27%{transform:translateY(0)}6.90%{transform:translateY(-116px)}8.53%,100%{transform:translateY(-9px)}}
+    .msr0{animation:msrk0 56.897647058823516s linear infinite}
+    @keyframes msrk0{0%,5.27%{transform:rotate(0deg)}8.53%,100%{transform:rotate(220deg)}}
+    .msx1{animation:msxk1 56.897647058823516s linear infinite}
+    @keyframes msxk1{0%,9.46%{transform:translateX(0);opacity:0}9.49%{opacity:1}12.75%{transform:translateX(528px);opacity:1}12.80%,100%{transform:translateX(528px);opacity:0}}
+    .msy1{animation:msyk1 56.897647058823516s linear infinite}
+    @keyframes msyk1{0%,9.49%{transform:translateY(0)}11.12%{transform:translateY(-116px)}12.75%,100%{transform:translateY(18px)}}
+    .msr1{animation:msrk1 56.897647058823516s linear infinite}
+    @keyframes msrk1{0%,9.49%{transform:rotate(0deg)}12.75%,100%{transform:rotate(220deg)}}
+    .msx2{animation:msxk2 56.897647058823516s linear infinite}
+    @keyframes msxk2{0%,13.67%{transform:translateX(0);opacity:0}13.71%{opacity:1}17.29%{transform:translateX(658px);opacity:1}17.35%,100%{transform:translateX(658px);opacity:0}}
+    .msy2{animation:msyk2 56.897647058823516s linear infinite}
+    @keyframes msyk2{0%,13.71%{transform:translateY(0)}15.50%{transform:translateY(-120px)}17.29%,100%{transform:translateY(18px)}}
+    .msr2{animation:msrk2 56.897647058823516s linear infinite}
+    @keyframes msrk2{0%,13.71%{transform:rotate(0deg)}17.29%,100%{transform:rotate(220deg)}}
+    .msx3{animation:msxk3 56.897647058823516s linear infinite}
+    @keyframes msxk3{0%,17.89%{transform:translateX(0);opacity:0}17.93%{opacity:1}21.11%{transform:translateX(498px);opacity:1}21.16%,100%{transform:translateX(498px);opacity:0}}
+    .msy3{animation:msyk3 56.897647058823516s linear infinite}
+    @keyframes msyk3{0%,17.93%{transform:translateY(0)}19.52%{transform:translateY(-112.25px)}21.11%,100%{transform:translateY(0px)}}
+    .msr3{animation:msrk3 56.897647058823516s linear infinite}
+    @keyframes msrk3{0%,17.93%{transform:rotate(0deg)}21.11%,100%{transform:rotate(220deg)}}
+    .msx4{animation:msxk4 56.897647058823516s linear infinite}
+    @keyframes msxk4{0%,22.11%{transform:translateX(0);opacity:0}22.15%{opacity:1}25.76%{transform:translateX(668px);opacity:1}25.81%,100%{transform:translateX(668px);opacity:0}}
+    .msy4{animation:msyk4 56.897647058823516s linear infinite}
+    @keyframes msyk4{0%,22.15%{transform:translateY(0)}23.95%{transform:translateY(-120px)}25.76%,100%{transform:translateY(9px)}}
+    .msr4{animation:msrk4 56.897647058823516s linear infinite}
+    @keyframes msrk4{0%,22.15%{transform:rotate(0deg)}25.76%,100%{transform:rotate(220deg)}}
+    .msx5{animation:msxk5 56.897647058823516s linear infinite}
+    @keyframes msxk5{0%,26.33%{transform:translateX(0);opacity:0}26.36%{opacity:1}30.12%{transform:translateX(728px);opacity:1}30.18%,100%{transform:translateX(728px);opacity:0}}
+    .msy5{animation:msyk5 56.897647058823516s linear infinite}
+    @keyframes msyk5{0%,26.36%{transform:translateY(0)}28.24%{transform:translateY(-120px)}30.12%,100%{transform:translateY(18px)}}
+    .msr5{animation:msrk5 56.897647058823516s linear infinite}
+    @keyframes msrk5{0%,26.36%{transform:rotate(0deg)}30.12%,100%{transform:rotate(220deg)}}
+    .msx6{animation:msxk6 56.897647058823516s linear infinite}
+    @keyframes msxk6{0%,30.55%{transform:translateX(0);opacity:0}30.58%{opacity:1}34.14%{transform:translateX(648px);opacity:1}34.19%,100%{transform:translateX(648px);opacity:0}}
+    .msy6{animation:msyk6 56.897647058823516s linear infinite}
+    @keyframes msyk6{0%,30.58%{transform:translateY(0)}32.36%{transform:translateY(-120px)}34.14%,100%{transform:translateY(0px)}}
+    .msr6{animation:msrk6 56.897647058823516s linear infinite}
+    @keyframes msrk6{0%,30.58%{transform:rotate(0deg)}34.14%,100%{transform:rotate(220deg)}}
+    .msx7{animation:msxk7 56.897647058823516s linear infinite}
+    @keyframes msxk7{0%,34.76%{transform:translateX(0);opacity:0}34.80%{opacity:1}38.46%{transform:translateX(688px);opacity:1}38.51%,100%{transform:translateX(688px);opacity:0}}
+    .msy7{animation:msyk7 56.897647058823516s linear infinite}
+    @keyframes msyk7{0%,34.80%{transform:translateY(0)}36.63%{transform:translateY(-120px)}38.46%,100%{transform:translateY(9px)}}
+    .msr7{animation:msrk7 56.897647058823516s linear infinite}
+    @keyframes msrk7{0%,34.80%{transform:rotate(0deg)}38.46%,100%{transform:rotate(220deg)}}
+    .msx8{animation:msxk8 56.897647058823516s linear infinite}
+    @keyframes msxk8{0%,38.98%{transform:translateX(0);opacity:0}39.02%{opacity:1}42.55%{transform:translateX(638px);opacity:1}42.61%,100%{transform:translateX(638px);opacity:0}}
+    .msy8{animation:msyk8 56.897647058823516s linear infinite}
+    @keyframes msyk8{0%,39.02%{transform:translateY(0)}40.79%{transform:translateY(-120px)}42.55%,100%{transform:translateY(0px)}}
+    .msr8{animation:msrk8 56.897647058823516s linear infinite}
+    @keyframes msrk8{0%,39.02%{transform:rotate(0deg)}42.55%,100%{transform:rotate(220deg)}}
+    .msx9{animation:msxk9 56.897647058823516s linear infinite}
+    @keyframes msxk9{0%,43.20%{transform:translateX(0);opacity:0}43.24%{opacity:1}46.75%{transform:translateX(628px);opacity:1}46.80%,100%{transform:translateX(628px);opacity:0}}
+    .msy9{animation:msyk9 56.897647058823516s linear infinite}
+    @keyframes msyk9{0%,43.24%{transform:translateY(0)}44.99%{transform:translateY(-120px)}46.75%,100%{transform:translateY(-18px)}}
+    .msr9{animation:msrk9 56.897647058823516s linear infinite}
+    @keyframes msrk9{0%,43.24%{transform:rotate(0deg)}46.75%,100%{transform:rotate(220deg)}}
+    .msx10{animation:msxk10 56.897647058823516s linear infinite}
+    @keyframes msxk10{0%,47.42%{transform:translateX(0);opacity:0}47.45%{opacity:1}50.86%{transform:translateX(588px);opacity:1}50.92%,100%{transform:translateX(588px);opacity:0}}
+    .msy10{animation:msyk10 56.897647058823516s linear infinite}
+    @keyframes msyk10{0%,47.45%{transform:translateY(0)}49.16%{transform:translateY(-120px)}50.86%,100%{transform:translateY(0px)}}
+    .msr10{animation:msrk10 56.897647058823516s linear infinite}
+    @keyframes msrk10{0%,47.45%{transform:rotate(0deg)}50.86%,100%{transform:rotate(220deg)}}
+    .msx11{animation:msxk11 56.897647058823516s linear infinite}
+    @keyframes msxk11{0%,51.64%{transform:translateX(0);opacity:0}51.67%{opacity:1}55.26%{transform:translateX(658px);opacity:1}55.31%,100%{transform:translateX(658px);opacity:0}}
+    .msy11{animation:msyk11 56.897647058823516s linear infinite}
+    @keyframes msyk11{0%,51.67%{transform:translateY(0)}53.46%{transform:translateY(-120px)}55.26%,100%{transform:translateY(18px)}}
+    .msr11{animation:msrk11 56.897647058823516s linear infinite}
+    @keyframes msrk11{0%,51.67%{transform:rotate(0deg)}55.26%,100%{transform:rotate(220deg)}}
+    .msx12{animation:msxk12 56.897647058823516s linear infinite}
+    @keyframes msxk12{0%,55.85%{transform:translateX(0);opacity:0}55.89%{opacity:1}59.32%{transform:translateX(598px);opacity:1}59.38%,100%{transform:translateX(598px);opacity:0}}
+    .msy12{animation:msyk12 56.897647058823516s linear infinite}
+    @keyframes msyk12{0%,55.89%{transform:translateY(0)}57.61%{transform:translateY(-120px)}59.32%,100%{transform:translateY(9px)}}
+    .msr12{animation:msrk12 56.897647058823516s linear infinite}
+    @keyframes msrk12{0%,55.89%{transform:rotate(0deg)}59.32%,100%{transform:rotate(220deg)}}
+    .msx13{animation:msxk13 56.897647058823516s linear infinite}
+    @keyframes msxk13{0%,60.07%{transform:translateX(0);opacity:0}60.11%{opacity:1}63.79%{transform:translateX(698px);opacity:1}63.85%,100%{transform:translateX(698px);opacity:0}}
+    .msy13{animation:msyk13 56.897647058823516s linear infinite}
+    @keyframes msyk13{0%,60.11%{transform:translateY(0)}61.95%{transform:translateY(-120px)}63.79%,100%{transform:translateY(18px)}}
+    .msr13{animation:msrk13 56.897647058823516s linear infinite}
+    @keyframes msrk13{0%,60.11%{transform:rotate(0deg)}63.79%,100%{transform:rotate(220deg)}}
+    .msx14{animation:msxk14 56.897647058823516s linear infinite}
+    @keyframes msxk14{0%,64.29%{transform:translateX(0);opacity:0}64.33%{opacity:1}67.86%{transform:translateX(638px);opacity:1}67.91%,100%{transform:translateX(638px);opacity:0}}
+    .msy14{animation:msyk14 56.897647058823516s linear infinite}
+    @keyframes msyk14{0%,64.33%{transform:translateY(0)}66.09%{transform:translateY(-120px)}67.86%,100%{transform:translateY(18px)}}
+    .msr14{animation:msrk14 56.897647058823516s linear infinite}
+    @keyframes msrk14{0%,64.33%{transform:rotate(0deg)}67.86%,100%{transform:rotate(220deg)}}
+    .msx15{animation:msxk15 56.897647058823516s linear infinite}
+    @keyframes msxk15{0%,68.51%{transform:translateX(0);opacity:0}68.54%{opacity:1}72.28%{transform:translateX(718px);opacity:1}72.33%,100%{transform:translateX(718px);opacity:0}}
+    .msy15{animation:msyk15 56.897647058823516s linear infinite}
+    @keyframes msyk15{0%,68.54%{transform:translateY(0)}70.41%{transform:translateY(-120px)}72.28%,100%{transform:translateY(18px)}}
+    .msr15{animation:msrk15 56.897647058823516s linear infinite}
+    @keyframes msrk15{0%,68.54%{transform:rotate(0deg)}72.28%,100%{transform:rotate(220deg)}}
+    .msx16{animation:msxk16 56.897647058823516s linear infinite}
+    @keyframes msxk16{0%,72.73%{transform:translateX(0);opacity:0}72.76%{opacity:1}76.40%{transform:translateX(678px);opacity:1}76.45%,100%{transform:translateX(678px);opacity:0}}
+    .msy16{animation:msyk16 56.897647058823516s linear infinite}
+    @keyframes msyk16{0%,72.76%{transform:translateY(0)}74.58%{transform:translateY(-120px)}76.40%,100%{transform:translateY(18px)}}
+    .msr16{animation:msrk16 56.897647058823516s linear infinite}
+    @keyframes msrk16{0%,72.76%{transform:rotate(0deg)}76.40%,100%{transform:rotate(220deg)}}
+    .msx17{animation:msxk17 56.897647058823516s linear infinite}
+    @keyframes msxk17{0%,78.03%{transform:translateX(0);opacity:0}78.07%{opacity:1}82.04%{transform:translateX(812px);opacity:1}82.09%,100%{transform:translateX(812px);opacity:0}}
+    .msy17{animation:msyk17 56.897647058823516s linear infinite}
+    @keyframes msyk17{0%,78.07%{transform:translateY(0)}80.05%{transform:translateY(-120px)}82.04%,100%{transform:translateY(-82px)}}
+    .msr17{animation:msrk17 56.897647058823516s linear infinite}
+    @keyframes msrk17{0%,78.07%{transform:rotate(0deg)}82.04%,100%{transform:rotate(220deg)}}
+    .msx18{animation:msxk18 56.897647058823516s linear infinite}
+    @keyframes msxk18{0%,83.58%{transform:translateX(0);opacity:0}83.62%{opacity:1}87.59%{transform:translateX(812px);opacity:1}87.64%,100%{transform:translateX(812px);opacity:0}}
+    .msy18{animation:msyk18 56.897647058823516s linear infinite}
+    @keyframes msyk18{0%,83.62%{transform:translateY(0)}85.61%{transform:translateY(-120px)}87.59%,100%{transform:translateY(-48px)}}
+    .msr18{animation:msrk18 56.897647058823516s linear infinite}
+    @keyframes msrk18{0%,83.62%{transform:rotate(0deg)}87.59%,100%{transform:rotate(220deg)}}
+    .msx19{animation:msxk19 56.897647058823516s linear infinite}
+    @keyframes msxk19{0%,89.14%{transform:translateX(0);opacity:0}89.17%{opacity:1}93.15%{transform:translateX(812px);opacity:1}93.20%,100%{transform:translateX(812px);opacity:0}}
+    .msy19{animation:msyk19 56.897647058823516s linear infinite}
+    @keyframes msyk19{0%,89.17%{transform:translateY(0)}91.16%{transform:translateY(-120px)}93.15%,100%{transform:translateY(-8px)}}
+    .msr19{animation:msrk19 56.897647058823516s linear infinite}
+    @keyframes msrk19{0%,89.17%{transform:rotate(0deg)}93.15%,100%{transform:rotate(220deg)}}
+    .ef0{animation:efk0 56.897647058823516s linear infinite}
+    @keyframes efk0{0%,8.50%{opacity:0;transform:scale(0.3)}8.53%{opacity:1;transform:scale(1)}8.85%,100%{opacity:0;transform:scale(1.3)}}
+    .ep0{animation:epk0 56.897647058823516s linear infinite}
+    @keyframes epk0{0%,8.50%{opacity:0;transform:translate(0,0)}8.53%{opacity:1}9.06%{transform:translate(var(--px),var(--py))}9.50%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}9.59%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef1{animation:efk1 56.897647058823516s linear infinite}
+    @keyframes efk1{0%,12.71%{opacity:0;transform:scale(0.3)}12.75%{opacity:1;transform:scale(1)}13.07%,100%{opacity:0;transform:scale(1.3)}}
+    .ep1{animation:epk1 56.897647058823516s linear infinite}
+    @keyframes epk1{0%,12.71%{opacity:0;transform:translate(0,0)}12.75%{opacity:1}13.28%{transform:translate(var(--px),var(--py))}13.72%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}13.80%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef2{animation:efk2 56.897647058823516s linear infinite}
+    @keyframes efk2{0%,17.26%{opacity:0;transform:scale(0.3)}17.29%{opacity:1;transform:scale(1)}17.61%,100%{opacity:0;transform:scale(1.3)}}
+    .ep2{animation:epk2 56.897647058823516s linear infinite}
+    @keyframes epk2{0%,17.26%{opacity:0;transform:translate(0,0)}17.29%{opacity:1}17.82%{transform:translate(var(--px),var(--py))}18.26%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}18.35%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef3{animation:efk3 56.897647058823516s linear infinite}
+    @keyframes efk3{0%,21.08%{opacity:0;transform:scale(0.3)}21.11%{opacity:1;transform:scale(1)}21.43%,100%{opacity:0;transform:scale(1.3)}}
+    .ep3{animation:epk3 56.897647058823516s linear infinite}
+    @keyframes epk3{0%,21.08%{opacity:0;transform:translate(0,0)}21.11%{opacity:1}21.64%{transform:translate(var(--px),var(--py))}22.08%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}22.17%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef4{animation:efk4 56.897647058823516s linear infinite}
+    @keyframes efk4{0%,25.72%{opacity:0;transform:scale(0.3)}25.76%{opacity:1;transform:scale(1)}26.07%,100%{opacity:0;transform:scale(1.3)}}
+    .ep4{animation:epk4 56.897647058823516s linear infinite}
+    @keyframes epk4{0%,25.72%{opacity:0;transform:translate(0,0)}25.76%{opacity:1}26.28%{transform:translate(var(--px),var(--py))}26.72%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}26.81%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef5{animation:efk5 56.897647058823516s linear infinite}
+    @keyframes efk5{0%,30.09%{opacity:0;transform:scale(0.3)}30.12%{opacity:1;transform:scale(1)}30.44%,100%{opacity:0;transform:scale(1.3)}}
+    .ep5{animation:epk5 56.897647058823516s linear infinite}
+    @keyframes epk5{0%,30.09%{opacity:0;transform:translate(0,0)}30.12%{opacity:1}30.65%{transform:translate(var(--px),var(--py))}31.09%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}31.18%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef6{animation:efk6 56.897647058823516s linear infinite}
+    @keyframes efk6{0%,34.11%{opacity:0;transform:scale(0.3)}34.14%{opacity:1;transform:scale(1)}34.46%,100%{opacity:0;transform:scale(1.3)}}
+    .ep6{animation:epk6 56.897647058823516s linear infinite}
+    @keyframes epk6{0%,34.11%{opacity:0;transform:translate(0,0)}34.14%{opacity:1}34.67%{transform:translate(var(--px),var(--py))}35.11%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}35.20%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef7{animation:efk7 56.897647058823516s linear infinite}
+    @keyframes efk7{0%,38.42%{opacity:0;transform:scale(0.3)}38.46%{opacity:1;transform:scale(1)}38.78%,100%{opacity:0;transform:scale(1.3)}}
+    .ep7{animation:epk7 56.897647058823516s linear infinite}
+    @keyframes epk7{0%,38.42%{opacity:0;transform:translate(0,0)}38.46%{opacity:1}38.99%{transform:translate(var(--px),var(--py))}39.43%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}39.51%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef8{animation:efk8 56.897647058823516s linear infinite}
+    @keyframes efk8{0%,42.52%{opacity:0;transform:scale(0.3)}42.55%{opacity:1;transform:scale(1)}42.87%,100%{opacity:0;transform:scale(1.3)}}
+    .ep8{animation:epk8 56.897647058823516s linear infinite}
+    @keyframes epk8{0%,42.52%{opacity:0;transform:translate(0,0)}42.55%{opacity:1}43.08%{transform:translate(var(--px),var(--py))}43.52%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}43.61%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef9{animation:efk9 56.897647058823516s linear infinite}
+    @keyframes efk9{0%,46.71%{opacity:0;transform:scale(0.3)}46.75%{opacity:1;transform:scale(1)}47.06%,100%{opacity:0;transform:scale(1.3)}}
+    .ep9{animation:epk9 56.897647058823516s linear infinite}
+    @keyframes epk9{0%,46.71%{opacity:0;transform:translate(0,0)}46.75%{opacity:1}47.27%{transform:translate(var(--px),var(--py))}47.71%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}47.80%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef10{animation:efk10 56.897647058823516s linear infinite}
+    @keyframes efk10{0%,50.83%{opacity:0;transform:scale(0.3)}50.86%{opacity:1;transform:scale(1)}51.18%,100%{opacity:0;transform:scale(1.3)}}
+    .ep10{animation:epk10 56.897647058823516s linear infinite}
+    @keyframes epk10{0%,50.83%{opacity:0;transform:translate(0,0)}50.86%{opacity:1}51.39%{transform:translate(var(--px),var(--py))}51.83%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}51.92%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef11{animation:efk11 56.897647058823516s linear infinite}
+    @keyframes efk11{0%,55.22%{opacity:0;transform:scale(0.3)}55.26%{opacity:1;transform:scale(1)}55.57%,100%{opacity:0;transform:scale(1.3)}}
+    .ep11{animation:epk11 56.897647058823516s linear infinite}
+    @keyframes epk11{0%,55.22%{opacity:0;transform:translate(0,0)}55.26%{opacity:1}55.78%{transform:translate(var(--px),var(--py))}56.22%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}56.31%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef12{animation:efk12 56.897647058823516s linear infinite}
+    @keyframes efk12{0%,59.29%{opacity:0;transform:scale(0.3)}59.32%{opacity:1;transform:scale(1)}59.64%,100%{opacity:0;transform:scale(1.3)}}
+    .ep12{animation:epk12 56.897647058823516s linear infinite}
+    @keyframes epk12{0%,59.29%{opacity:0;transform:translate(0,0)}59.32%{opacity:1}59.85%{transform:translate(var(--px),var(--py))}60.29%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}60.38%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef13{animation:efk13 56.897647058823516s linear infinite}
+    @keyframes efk13{0%,63.76%{opacity:0;transform:scale(0.3)}63.79%{opacity:1;transform:scale(1)}64.11%,100%{opacity:0;transform:scale(1.3)}}
+    .ep13{animation:epk13 56.897647058823516s linear infinite}
+    @keyframes epk13{0%,63.76%{opacity:0;transform:translate(0,0)}63.79%{opacity:1}64.32%{transform:translate(var(--px),var(--py))}64.76%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}64.85%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef14{animation:efk14 56.897647058823516s linear infinite}
+    @keyframes efk14{0%,67.83%{opacity:0;transform:scale(0.3)}67.86%{opacity:1;transform:scale(1)}68.18%,100%{opacity:0;transform:scale(1.3)}}
+    .ep14{animation:epk14 56.897647058823516s linear infinite}
+    @keyframes epk14{0%,67.83%{opacity:0;transform:translate(0,0)}67.86%{opacity:1}68.39%{transform:translate(var(--px),var(--py))}68.83%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}68.92%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef15{animation:efk15 56.897647058823516s linear infinite}
+    @keyframes efk15{0%,72.25%{opacity:0;transform:scale(0.3)}72.28%{opacity:1;transform:scale(1)}72.60%,100%{opacity:0;transform:scale(1.3)}}
+    .ep15{animation:epk15 56.897647058823516s linear infinite}
+    @keyframes epk15{0%,72.25%{opacity:0;transform:translate(0,0)}72.28%{opacity:1}72.81%{transform:translate(var(--px),var(--py))}73.25%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}73.33%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef16{animation:efk16 56.897647058823516s linear infinite}
+    @keyframes efk16{0%,76.36%{opacity:0;transform:scale(0.3)}76.40%{opacity:1;transform:scale(1)}76.71%,100%{opacity:0;transform:scale(1.3)}}
+    .ep16{animation:epk16 56.897647058823516s linear infinite}
+    @keyframes epk16{0%,76.36%{opacity:0;transform:translate(0,0)}76.40%{opacity:1}76.93%{transform:translate(var(--px),var(--py))}77.36%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}77.45%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef17{animation:efk17 56.897647058823516s linear infinite}
+    @keyframes efk17{0%,82.00%{opacity:0;transform:scale(0.3)}82.04%{opacity:1;transform:scale(1)}82.35%,100%{opacity:0;transform:scale(1.3)}}
+    .ep17{animation:epk17 56.897647058823516s linear infinite}
+    @keyframes epk17{0%,82.00%{opacity:0;transform:translate(0,0)}82.04%{opacity:1}82.57%{transform:translate(var(--px),var(--py))}83.00%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}83.09%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef18{animation:efk18 56.897647058823516s linear infinite}
+    @keyframes efk18{0%,87.56%{opacity:0;transform:scale(0.3)}87.59%{opacity:1;transform:scale(1)}87.91%,100%{opacity:0;transform:scale(1.3)}}
+    .ep18{animation:epk18 56.897647058823516s linear infinite}
+    @keyframes epk18{0%,87.56%{opacity:0;transform:translate(0,0)}87.59%{opacity:1}88.12%{transform:translate(var(--px),var(--py))}88.56%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}88.65%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .ef19{animation:efk19 56.897647058823516s linear infinite}
+    @keyframes efk19{0%,93.11%{opacity:0;transform:scale(0.3)}93.15%{opacity:1;transform:scale(1)}93.46%,100%{opacity:0;transform:scale(1.3)}}
+    .ep19{animation:epk19 56.897647058823516s linear infinite}
+    @keyframes epk19{0%,93.11%{opacity:0;transform:translate(0,0)}93.15%{opacity:1}93.67%{transform:translate(var(--px),var(--py))}94.11%{opacity:1;transform:translate(calc(var(--px)*1.5),12px)}94.20%,100%{opacity:0;transform:translate(calc(var(--px)*1.5),12px)}}
+    .chA{animation:chAk 56.897647058823516s linear infinite}
+    @keyframes chAk{0%,82.00%{opacity:1}82.04%,100%{opacity:0}}
+    .chB{animation:chBk 56.897647058823516s linear infinite}
+    @keyframes chBk{0%,87.56%{opacity:1}87.59%,100%{opacity:0}}
+    .chC{animation:chCk 56.897647058823516s linear infinite}
+    @keyframes chCk{0%,93.11%{opacity:1}93.15%,100%{opacity:0}}
   </style>
-  <g fill="#e6edf3"><rect x="76" y="30" width="16" height="4"/><rect x="72" y="34" width="24" height="4"/><rect x="72" y="38" width="24" height="4"/><rect x="68" y="42" width="32" height="4"/><rect x="72" y="46" width="24" height="4"/><rect x="72" y="50" width="24" height="4"/><rect x="76" y="54" width="16" height="4"/></g><g fill="#30363d" opacity="0.6"><rect x="84" y="38" width="8" height="4"/><rect x="76" y="46" width="4" height="4"/></g><rect x="206" y="50" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:2.6s"/><rect x="202" y="76" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:1.0s"/><rect x="116" y="50" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:1.0s"/><rect x="200" y="29" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:0.2s"/><rect x="640" y="22" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:1.5s"/><rect x="492" y="51" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:2.6s"/><rect x="591" y="58" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:0.5s"/><rect x="565" y="58" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:0.9s"/><rect x="633" y="41" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:2.2s"/><rect x="624" y="77" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:1.5s"/><rect x="276" y="52" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:1.7s"/><rect x="101" y="64" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:2.2s"/><g fill="#151c25">
+  <g fill="#e6edf3"><rect x="76" y="30" width="16" height="4"/><rect x="72" y="34" width="24" height="4"/><rect x="72" y="38" width="24" height="4"/><rect x="68" y="42" width="32" height="4"/><rect x="72" y="46" width="24" height="4"/><rect x="72" y="50" width="24" height="4"/><rect x="76" y="54" width="16" height="4"/></g><g fill="#30363d" opacity="0.6"><rect x="84" y="38" width="8" height="4"/><rect x="76" y="46" width="4" height="4"/></g><rect x="401" y="51" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:2.0s"/><rect x="211" y="65" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:0.5s"/><rect x="323" y="78" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:0.3s"/><rect x="507" y="49" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:2.8s"/><rect x="754" y="35" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:1.6s"/><rect x="109" y="39" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:1.2s"/><rect x="410" y="72" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:0.9s"/><rect x="673" y="66" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:0.6s"/><rect x="722" y="38" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:1.3s"/><rect x="187" y="58" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:1.5s"/><rect x="386" y="76" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:1.5s"/><rect x="166" y="29" width="2" height="2" fill="#e6edf3" class="tw" style="animation-delay:2.3s"/><g fill="#151c25">
     <rect x="32" y="152" width="44" height="4"/>
     <rect x="16" y="156" width="76" height="4"/>
     <rect x="120" y="156" width="52" height="4"/>
@@ -504,21 +498,21 @@
     <rect x="-8" y="164" width="212" height="4"/>
     <rect x="-16" y="168" width="252" height="4"/></g>
     <rect x="0" y="172" width="900" height="26" fill="#161b22"/>
-    <rect x="0" y="172" width="900" height="2" fill="#30363d"/><rect x="71" y="169" width="3" height="3" fill="#0e4429"/>
-      <rect x="75" y="167" width="2" height="5" fill="#006d32"/><rect x="426" y="169" width="3" height="3" fill="#0e4429"/>
-      <rect x="430" y="167" width="2" height="5" fill="#006d32"/><rect x="216" y="169" width="3" height="3" fill="#006d32"/>
-      <rect x="220" y="167" width="2" height="5" fill="#26a641"/><rect x="189" y="169" width="3" height="3" fill="#0e4429"/>
-      <rect x="193" y="167" width="2" height="5" fill="#006d32"/><rect x="642" y="169" width="3" height="3" fill="#006d32"/>
-      <rect x="646" y="167" width="2" height="5" fill="#26a641"/><rect x="381" y="169" width="3" height="3" fill="#006d32"/>
-      <rect x="385" y="167" width="2" height="5" fill="#26a641"/><rect x="513" y="169" width="3" height="3" fill="#006d32"/>
-      <rect x="517" y="167" width="2" height="5" fill="#26a641"/><rect x="726" y="169" width="3" height="3" fill="#0e4429"/>
-      <rect x="730" y="167" width="2" height="5" fill="#006d32"/><rect x="456" y="169" width="3" height="3" fill="#006d32"/>
-      <rect x="460" y="167" width="2" height="5" fill="#26a641"/><rect x="536" y="169" width="3" height="3" fill="#006d32"/>
-      <rect x="540" y="167" width="2" height="5" fill="#26a641"/><rect x="759" y="169" width="3" height="3" fill="#006d32"/>
-      <rect x="763" y="167" width="2" height="5" fill="#26a641"/><rect x="172" y="169" width="3" height="3" fill="#006d32"/>
-      <rect x="176" y="167" width="2" height="5" fill="#26a641"/><rect x="100" y="169" width="3" height="3" fill="#0e4429"/>
-      <rect x="104" y="167" width="2" height="5" fill="#006d32"/><rect x="445" y="169" width="3" height="3" fill="#006d32"/>
-      <rect x="449" y="167" width="2" height="5" fill="#26a641"/><g>
+    <rect x="0" y="172" width="900" height="2" fill="#30363d"/><rect x="387" y="169" width="3" height="3" fill="#006d32"/>
+      <rect x="391" y="167" width="2" height="5" fill="#26a641"/><rect x="344" y="169" width="3" height="3" fill="#0e4429"/>
+      <rect x="348" y="167" width="2" height="5" fill="#006d32"/><rect x="187" y="169" width="3" height="3" fill="#006d32"/>
+      <rect x="191" y="167" width="2" height="5" fill="#26a641"/><rect x="397" y="169" width="3" height="3" fill="#0e4429"/>
+      <rect x="401" y="167" width="2" height="5" fill="#006d32"/><rect x="749" y="169" width="3" height="3" fill="#006d32"/>
+      <rect x="753" y="167" width="2" height="5" fill="#26a641"/><rect x="753" y="169" width="3" height="3" fill="#006d32"/>
+      <rect x="757" y="167" width="2" height="5" fill="#26a641"/><rect x="709" y="169" width="3" height="3" fill="#0e4429"/>
+      <rect x="713" y="167" width="2" height="5" fill="#006d32"/><rect x="63" y="169" width="3" height="3" fill="#006d32"/>
+      <rect x="67" y="167" width="2" height="5" fill="#26a641"/><rect x="286" y="169" width="3" height="3" fill="#006d32"/>
+      <rect x="290" y="167" width="2" height="5" fill="#26a641"/><rect x="415" y="169" width="3" height="3" fill="#006d32"/>
+      <rect x="419" y="167" width="2" height="5" fill="#26a641"/><rect x="725" y="169" width="3" height="3" fill="#0e4429"/>
+      <rect x="729" y="167" width="2" height="5" fill="#006d32"/><rect x="46" y="169" width="3" height="3" fill="#0e4429"/>
+      <rect x="50" y="167" width="2" height="5" fill="#006d32"/><rect x="261" y="169" width="3" height="3" fill="#0e4429"/>
+      <rect x="265" y="167" width="2" height="5" fill="#006d32"/><rect x="306" y="169" width="3" height="3" fill="#0e4429"/>
+      <rect x="310" y="167" width="2" height="5" fill="#006d32"/><g>
     <g fill="#8f3a1c">
       <rect x="30" y="152" width="8" height="4"/>
       <rect x="26" y="156" width="16" height="4"/>
@@ -594,69 +588,75 @@
         <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(548 168)"><g class="fk15" style="--fx:-8px;--fy2:-10px">
         <rect x="-2" y="-2" width="4" height="4" fill="#006d32"/></g></g><g transform="translate(548 168)"><g class="fk15" style="--fx:-3px;--fy2:-13px">
         <rect x="-2" y="-2" width="4" height="4" fill="#006d32"/></g></g><g transform="translate(548 168)"><g class="fk15" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#006d32"/></g></g><g transform="translate(558 168)"><g class="fk16" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(558 168)"><g class="fk16" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(558 168)"><g class="fk16" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(568 150)"><g class="fk17" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(568 150)"><g class="fk17" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(568 150)"><g class="fk17" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(568 159)"><g class="fk18" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(568 159)"><g class="fk18" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(568 159)"><g class="fk18" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(568 168)"><g class="fk19" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(568 168)"><g class="fk19" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(568 168)"><g class="fk19" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(578 150)"><g class="fk20" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(578 150)"><g class="fk20" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(578 150)"><g class="fk20" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(578 159)"><g class="fk21" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(578 159)"><g class="fk21" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(578 159)"><g class="fk21" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(578 168)"><g class="fk22" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(578 168)"><g class="fk22" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(578 168)"><g class="fk22" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(588 159)"><g class="fk23" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 159)"><g class="fk23" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 159)"><g class="fk23" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(588 168)"><g class="fk24" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 168)"><g class="fk24" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 168)"><g class="fk24" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(598 168)"><g class="fk25" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(598 168)"><g class="fk25" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(598 168)"><g class="fk25" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(628 159)"><g class="fk26" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(628 159)"><g class="fk26" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(628 159)"><g class="fk26" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#006d32"/></g></g><g transform="translate(578 150)"><g class="fk16" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(578 150)"><g class="fk16" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(578 150)"><g class="fk16" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(578 159)"><g class="fk17" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(578 159)"><g class="fk17" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(578 159)"><g class="fk17" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(578 168)"><g class="fk18" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#006d32"/></g></g><g transform="translate(578 168)"><g class="fk18" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#006d32"/></g></g><g transform="translate(578 168)"><g class="fk18" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#006d32"/></g></g><g transform="translate(588 132)"><g class="fk19" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 132)"><g class="fk19" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 132)"><g class="fk19" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(588 141)"><g class="fk20" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 141)"><g class="fk20" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 141)"><g class="fk20" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(588 150)"><g class="fk21" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 150)"><g class="fk21" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 150)"><g class="fk21" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(588 159)"><g class="fk22" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 159)"><g class="fk22" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 159)"><g class="fk22" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(588 168)"><g class="fk23" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 168)"><g class="fk23" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(588 168)"><g class="fk23" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(598 168)"><g class="fk24" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(598 168)"><g class="fk24" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(598 168)"><g class="fk24" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(618 159)"><g class="fk25" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(618 159)"><g class="fk25" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(618 159)"><g class="fk25" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(618 168)"><g class="fk26" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(618 168)"><g class="fk26" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(618 168)"><g class="fk26" style="--fx:4px;--fy2:-7px">
         <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(628 168)"><g class="fk27" style="--fx:-8px;--fy2:-10px">
         <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(628 168)"><g class="fk27" style="--fx:-3px;--fy2:-13px">
         <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(628 168)"><g class="fk27" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(638 168)"><g class="fk28" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(638 168)"><g class="fk28" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(638 168)"><g class="fk28" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(648 159)"><g class="fk29" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 159)"><g class="fk29" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 159)"><g class="fk29" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(648 168)"><g class="fk30" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 168)"><g class="fk30" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 168)"><g class="fk30" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(658 159)"><g class="fk31" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(658 159)"><g class="fk31" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(658 159)"><g class="fk31" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(658 168)"><g class="fk32" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(658 168)"><g class="fk32" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(658 168)"><g class="fk32" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(668 168)"><g class="fk33" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(668 168)"><g class="fk33" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(668 168)"><g class="fk33" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(678 168)"><g class="fk34" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(678 168)"><g class="fk34" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(678 168)"><g class="fk34" style="--fx:4px;--fy2:-7px">
-        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(758 168)"><g class="fk35" style="--fx:-8px;--fy2:-10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(758 168)"><g class="fk35" style="--fx:-3px;--fy2:-13px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(758 168)"><g class="fk35" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(638 159)"><g class="fk28" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(638 159)"><g class="fk28" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(638 159)"><g class="fk28" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(638 168)"><g class="fk29" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(638 168)"><g class="fk29" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(638 168)"><g class="fk29" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(648 141)"><g class="fk30" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 141)"><g class="fk30" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 141)"><g class="fk30" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(648 150)"><g class="fk31" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 150)"><g class="fk31" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 150)"><g class="fk31" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(648 159)"><g class="fk32" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 159)"><g class="fk32" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 159)"><g class="fk32" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(648 168)"><g class="fk33" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 168)"><g class="fk33" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(648 168)"><g class="fk33" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(658 159)"><g class="fk34" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(658 159)"><g class="fk34" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(658 159)"><g class="fk34" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(658 168)"><g class="fk35" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(658 168)"><g class="fk35" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(658 168)"><g class="fk35" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(668 159)"><g class="fk36" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(668 159)"><g class="fk36" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(668 159)"><g class="fk36" style="--fx:4px;--fy2:-7px">
+        <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g transform="translate(668 168)"><g class="fk37" style="--fx:-8px;--fy2:-10px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(668 168)"><g class="fk37" style="--fx:-3px;--fy2:-13px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#0e4429"/></g></g><g transform="translate(668 168)"><g class="fk37" style="--fx:4px;--fy2:-7px">
         <rect x="-2" y="-2" width="4" height="2" fill="#0e4429"/></g></g><g class="chC">
     <rect x="812" y="124" width="80" height="48" fill="#545d68"/>
-    <rect x="876" y="128" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="840" y="128" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="864" y="124" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="840" y="128" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="840" y="128" width="8" height="4" fill="#343b44" opacity="0.5"/>
+    <rect x="860" y="148" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="872" y="156" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="836" y="128" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="856" y="124" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="836" y="132" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="824" y="140" width="8" height="4" fill="#343b44" opacity="0.5"/>
     <rect x="844" y="144" width="16" height="4" fill="#343b44"/>
     <rect x="840" y="148" width="24" height="24" fill="#343b44"/>
     <rect x="856" y="156" width="4" height="4" fill="#6e7681"/>
@@ -664,7 +664,7 @@
   <g class="chB">
     <rect x="812" y="72" width="80" height="52" fill="#545d68"/>
     <rect x="812" y="72" width="80" height="4" fill="#6e7681"/>
-    <rect x="860" y="92" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="848" y="92" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="840" y="104" width="8" height="4" fill="#343b44" opacity="0.5"/>
+    <rect x="860" y="88" width="8" height="4" fill="#343b44" opacity="0.5"/><rect x="840" y="88" width="8" height="4" fill="#343b44" opacity="0.5"/>
     <rect x="848" y="92" width="8" height="4" fill="#f2cc60"/>
     <rect x="844" y="96" width="16" height="16" fill="#f2cc60"/>
   </g>
@@ -674,7 +674,7 @@
         <rect x="852" y="20" width="24" height="4"/>
         <rect x="852" y="24" width="16" height="4"/>
         <rect x="852" y="28" width="24" height="4"/></g>
-    </g></g><g class="chC"><rect x="813" y="52" width="6" height="6" fill="#f85149"/><rect x="821" y="52" width="6" height="6" fill="#f85149"/><rect x="829" y="52" width="6" height="6" fill="#f85149"/><rect x="837" y="52" width="6" height="6" fill="#f85149"/><rect x="845" y="52" width="6" height="6" fill="#f85149"/><rect x="853" y="52" width="6" height="6" fill="#f85149"/><rect x="861" y="52" width="6" height="6" fill="#f85149"/><rect x="869" y="52" width="6" height="6" fill="#30363d"/><rect x="877" y="52" width="6" height="6" fill="#30363d"/><rect x="885" y="52" width="6" height="6" fill="#30363d"/></g><g transform="translate(40 150)"><g class="msx0"><g class="msy0">
+    </g></g><g class="chC"><rect x="813" y="52" width="6" height="6" fill="#f85149"/><rect x="821" y="52" width="6" height="6" fill="#f85149"/><rect x="829" y="52" width="6" height="6" fill="#f85149"/><rect x="837" y="52" width="6" height="6" fill="#f85149"/><rect x="845" y="52" width="6" height="6" fill="#f85149"/><rect x="853" y="52" width="6" height="6" fill="#f85149"/><rect x="861" y="52" width="6" height="6" fill="#30363d"/><rect x="869" y="52" width="6" height="6" fill="#30363d"/><rect x="877" y="52" width="6" height="6" fill="#30363d"/><rect x="885" y="52" width="6" height="6" fill="#30363d"/></g><g transform="translate(40 150)"><g class="msx0"><g class="msy0">
       <g class="msr0" style="transform-box:fill-box;transform-origin:center">
         <rect x="-3" y="-3" width="6" height="6" fill="#1c0f08"/>
         <rect x="-1" y="-6" width="2" height="3" fill="#e8683c"/></g></g></g></g><g transform="translate(40 150)"><g class="msx1"><g class="msy1">
@@ -734,10 +734,7 @@
         <rect x="-1" y="-6" width="2" height="3" fill="#e8683c"/></g></g></g></g><g transform="translate(40 150)"><g class="msx19"><g class="msy19">
       <g class="msr19" style="transform-box:fill-box;transform-origin:center">
         <rect x="-3" y="-3" width="6" height="6" fill="#1c0f08"/>
-        <rect x="-1" y="-6" width="2" height="3" fill="#e8683c"/></g></g></g></g><g transform="translate(40 150)"><g class="msx20"><g class="msy20">
-      <g class="msr20" style="transform-box:fill-box;transform-origin:center">
-        <rect x="-3" y="-3" width="6" height="6" fill="#1c0f08"/>
-        <rect x="-1" y="-6" width="2" height="3" fill="#e8683c"/></g></g></g></g><g transform="translate(638 123)"><g class="ef0"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep0" style="--px:-18px;--py:-14px">
+        <rect x="-1" y="-6" width="2" height="3" fill="#e8683c"/></g></g></g></g><g transform="translate(568 141)"><g class="ef0"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep0" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep0" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep0" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep0" style="--px:-22px;--py:0px">
@@ -747,7 +744,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep0" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep0" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep0" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(708 159)"><g class="ef1"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep1" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(568 168)"><g class="ef1"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep1" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep1" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep1" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep1" style="--px:-22px;--py:0px">
@@ -757,7 +754,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep1" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep1" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep1" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(668 150)"><g class="ef2"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep2" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(698 168)"><g class="ef2"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep2" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep2" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep2" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep2" style="--px:-22px;--py:0px">
@@ -767,7 +764,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep2" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep2" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep2" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(688 141)"><g class="ef3"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep3" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(538 150)"><g class="ef3"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep3" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep3" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep3" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep3" style="--px:-22px;--py:0px">
@@ -777,7 +774,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep3" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep3" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep3" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(668 150)"><g class="ef4"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep4" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(708 159)"><g class="ef4"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep4" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep4" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep4" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep4" style="--px:-22px;--py:0px">
@@ -787,7 +784,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep4" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep4" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep4" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(538 150)"><g class="ef5"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep5" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(768 168)"><g class="ef5"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep5" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep5" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep5" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep5" style="--px:-22px;--py:0px">
@@ -797,7 +794,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep5" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep5" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep5" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(648 150)"><g class="ef6"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep6" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(688 150)"><g class="ef6"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep6" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep6" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep6" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep6" style="--px:-22px;--py:0px">
@@ -807,7 +804,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep6" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep6" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep6" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(728 168)"><g class="ef7"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep7" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(728 159)"><g class="ef7"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep7" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep7" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep7" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep7" style="--px:-22px;--py:0px">
@@ -817,7 +814,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep7" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep7" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep7" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(578 168)"><g class="ef8"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep8" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(678 150)"><g class="ef8"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep8" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep8" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep8" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep8" style="--px:-22px;--py:0px">
@@ -827,7 +824,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep8" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep8" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep8" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(588 141)"><g class="ef9"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep9" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(668 132)"><g class="ef9"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep9" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep9" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep9" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep9" style="--px:-22px;--py:0px">
@@ -837,7 +834,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep9" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep9" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep9" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(748 168)"><g class="ef10"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep10" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(628 150)"><g class="ef10"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep10" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep10" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep10" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep10" style="--px:-22px;--py:0px">
@@ -847,7 +844,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep10" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep10" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep10" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(618 168)"><g class="ef11"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep11" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(698 168)"><g class="ef11"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep11" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep11" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep11" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep11" style="--px:-22px;--py:0px">
@@ -857,7 +854,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep11" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep11" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep11" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(638 150)"><g class="ef12"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep12" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(638 159)"><g class="ef12"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep12" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep12" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep12" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep12" style="--px:-22px;--py:0px">
@@ -867,7 +864,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep12" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep12" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep12" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(688 159)"><g class="ef13"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep13" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(738 168)"><g class="ef13"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep13" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep13" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep13" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep13" style="--px:-22px;--py:0px">
@@ -877,7 +874,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep13" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep13" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep13" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(768 159)"><g class="ef14"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep14" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(678 168)"><g class="ef14"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep14" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep14" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep14" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep14" style="--px:-22px;--py:0px">
@@ -887,7 +884,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep14" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep14" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep14" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(718 168)"><g class="ef15"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep15" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(758 168)"><g class="ef15"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep15" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep15" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep15" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep15" style="--px:-22px;--py:0px">
@@ -897,7 +894,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep15" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep15" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep15" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(698 168)"><g class="ef16"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep16" style="--px:-18px;--py:-14px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(718 168)"><g class="ef16"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep16" style="--px:-18px;--py:-14px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep16" style="--px:0px;--py:-20px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep16" style="--px:16px;--py:-12px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep16" style="--px:-22px;--py:0px">
@@ -907,17 +904,17 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep16" style="--px:4px;--py:-16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep16" style="--px:-8px;--py:16px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep16" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(728 168)"><g class="ef17"><rect x="-7" y="-7" width="14" height="14" fill="#f2b13c"/></g><g class="ep17" style="--px:-18px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep17" style="--px:0px;--py:-20px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep17" style="--px:16px;--py:-12px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep17" style="--px:-22px;--py:0px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g><g class="ep17" style="--px:20px;--py:-2px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep17" style="--px:-14px;--py:10px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep17" style="--px:12px;--py:12px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep17" style="--px:4px;--py:-16px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep17" style="--px:-8px;--py:16px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep17" style="--px:22px;--py:-14px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(852 68)"><g class="ef18"><rect x="-11.200000000000001" y="-11.200000000000001" width="22.400000000000002" height="22.400000000000002" fill="#f2b13c"/></g><g class="ep18" style="--px:-29px;--py:-22px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(852 68)"><g class="ef17"><rect x="-11.200000000000001" y="-11.200000000000001" width="22.400000000000002" height="22.400000000000002" fill="#f2b13c"/></g><g class="ep17" style="--px:-29px;--py:-22px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep17" style="--px:0px;--py:-32px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep17" style="--px:26px;--py:-19px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep17" style="--px:-35px;--py:0px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g><g class="ep17" style="--px:32px;--py:-3px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep17" style="--px:-22px;--py:16px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep17" style="--px:19px;--py:19px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep17" style="--px:6px;--py:-26px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep17" style="--px:-13px;--py:26px">
+        <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep17" style="--px:35px;--py:-22px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(852 102)"><g class="ef18"><rect x="-11.200000000000001" y="-11.200000000000001" width="22.400000000000002" height="22.400000000000002" fill="#f2b13c"/></g><g class="ep18" style="--px:-29px;--py:-22px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep18" style="--px:0px;--py:-32px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep18" style="--px:26px;--py:-19px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep18" style="--px:-35px;--py:0px">
@@ -927,7 +924,7 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep18" style="--px:6px;--py:-26px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep18" style="--px:-13px;--py:26px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep18" style="--px:35px;--py:-22px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(852 102)"><g class="ef19"><rect x="-11.200000000000001" y="-11.200000000000001" width="22.400000000000002" height="22.400000000000002" fill="#f2b13c"/></g><g class="ep19" style="--px:-29px;--py:-22px">
+        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(852 142)"><g class="ef19"><rect x="-11.200000000000001" y="-11.200000000000001" width="22.400000000000002" height="22.400000000000002" fill="#f2b13c"/></g><g class="ep19" style="--px:-29px;--py:-22px">
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep19" style="--px:0px;--py:-32px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep19" style="--px:26px;--py:-19px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep19" style="--px:-35px;--py:0px">
@@ -937,16 +934,6 @@
         <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep19" style="--px:6px;--py:-26px">
         <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep19" style="--px:-13px;--py:26px">
         <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep19" style="--px:35px;--py:-22px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g transform="translate(852 142)"><g class="ef20"><rect x="-11.200000000000001" y="-11.200000000000001" width="22.400000000000002" height="22.400000000000002" fill="#f2b13c"/></g><g class="ep20" style="--px:-29px;--py:-22px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep20" style="--px:0px;--py:-32px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep20" style="--px:26px;--py:-19px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep20" style="--px:-35px;--py:0px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g><g class="ep20" style="--px:32px;--py:-3px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep20" style="--px:-22px;--py:16px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep20" style="--px:19px;--py:19px">
-        <rect x="-3" y="-3" width="6" height="6" fill="#e8683c"/></g><g class="ep20" style="--px:6px;--py:-26px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#8b949e"/></g><g class="ep20" style="--px:-13px;--py:26px">
-        <rect x="-2" y="-2" width="4" height="4" fill="#e8683c"/></g><g class="ep20" style="--px:35px;--py:-22px">
         <rect x="-3" y="-3" width="6" height="6" fill="#8b949e"/></g></g><g class="chA"><g class="alert">
       <g fill="#f85149">
         <rect x="818" y="20" width="12" height="4"/>
